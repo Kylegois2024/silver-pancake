@@ -3,243 +3,271 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Core Workforce | Warehouse & Logistics Staffing, Sydney & Melbourne</title>
-<meta name="description" content="Core Workforce has staffed and placed over 2,000 employees across Sydney and Melbourne since 2021. Hire staff, find work or complete your National Police Check online.">
-<meta name="theme-color" content="#0B2A3C">
-<link rel="canonical" href="https://coreworkforce.net.au/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='8' fill='%230B2A3C'/%3E%3Ccircle cx='22' cy='22' r='14' fill='none' stroke='%238CC0E0' stroke-width='2'/%3E%3Ccircle cx='22' cy='22' r='7' fill='%23F6C515'/%3E%3C/svg%3E">
+  <title>Vertex Workforce | Warehouse & Logistics Staffing, Sydney, Melbourne & Queensland</title>
+<meta name="description" content="Vertex Workforce has staffed and placed over 2,000 employees across Sydney, Melbourne and Queensland since 2019. Hire staff, find work or complete your National Police Check online.">
+<meta name="theme-color" content="#111315">
+<link rel="canonical" href="https://vertexworkforce.net.au/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' fill='%23111315'/%3E%3Cpath d='M6 37L22 7l16 30z' fill='%23C6F135'/%3E%3Cpath d='M15 37l7-14 7 14z' fill='%23111315'/%3E%3C/svg%3E">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.5/babel.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script>emailjs.init({ publicKey: 'gyLSmTELTy9TaAXfx' });</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#0B2A3C;--ink-mid:#14405B;--ink-light:#2B6A8F;--signal:#1C6EA4;--signal-light:#8CC0E0;--signal-pale:#E3EEF6;--hv:#F6C515;--hv-deep:#DDAA00;--white:#fff;--off-white:#EEF2F5;--gray-light:#D3DCE3;--gray-mid:#5F7381;--gray-dark:#3F5360;--text:#14232E;--success:#1F6B4A;--success-bg:#E4F2EA;--error:#B3261E;--error-bg:#FBEAE8;--radius:6px;--radius-sm:4px;--shadow:0 1px 2px rgba(11,42,60,.08);--shadow-lg:0 18px 40px -22px rgba(11,42,60,.5);--head:'Archivo',sans-serif}
-body{font-family:'Public Sans',sans-serif;background:var(--off-white);color:var(--text);min-height:100vh;line-height:1.5}
-h1,h2,h3,.h1{font-family:var(--head);font-stretch:110%;font-weight:800;letter-spacing:-.01em}
-h4{font-family:var(--head);font-weight:700}
-:focus-visible{outline:3px solid var(--hv);outline-offset:2px}
-nav{background:#fff;padding:0 48px;display:flex;align-items:center;justify-content:space-between;height:72px;position:sticky;top:0;z-index:100;border-bottom:1px solid var(--gray-light)}
+:root{--ink:#111315;--ink-mid:#1D2024;--ink-light:#2F353B;--signal:#111315;--signal-light:#C6F135;--signal-pale:#ECF7C2;--hv:#C6F135;--hv-deep:#B2DD1C;--white:#fff;--off-white:#F2F3EE;--gray-light:#CBCEC3;--gray-mid:#666B5F;--gray-dark:#363B34;--text:#111315;--success:#1F6B4A;--success-bg:#E4F2EA;--error:#B3261E;--error-bg:#FBEAE8;--radius:0px;--radius-sm:0px;--shadow:none;--shadow-lg:7px 7px 0 var(--ink);--head:'Unbounded',sans-serif}
+body{font-family:'Manrope',sans-serif;background:var(--off-white);color:var(--text);min-height:100vh;line-height:1.55}
+h1,h2,h3,.h1{font-family:var(--head);font-weight:700;letter-spacing:-.02em}
+h4{font-family:var(--head);font-weight:600}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+nav{background:var(--ink);padding:0 40px;display:flex;align-items:center;gap:28px;height:68px;position:sticky;top:0;z-index:100;border-bottom:3px solid var(--hv)}
 .logo{display:flex;align-items:center;gap:12px;cursor:pointer}
-.logo-mark{width:42px;height:42px;flex-shrink:0;display:block;border-radius:8px}
-.logo-text strong{display:block;font-family:var(--head);font-stretch:112%;font-size:18px;font-weight:800;color:var(--ink);line-height:1.1}
-.logo-text span{font-size:12px;color:var(--gray-dark)}
-.nav-links{display:flex;align-items:center;gap:4px}
-.nb{background:none;border:none;color:var(--gray-dark);font-family:'Public Sans',sans-serif;font-size:14px;font-weight:500;padding:26px 12px 23px;cursor:pointer;border-bottom:3px solid transparent;transition:color .15s}
-.nb:hover{color:var(--ink)}
-.nb.active{color:var(--ink);border-bottom-color:var(--hv);font-weight:700}
-.btn-p,.btn-sub{background:var(--hv);color:var(--ink);border:none;border-radius:var(--radius-sm);padding:15px 30px;font-family:'Public Sans',sans-serif;font-size:15px;font-weight:700;cursor:pointer;transition:background .15s;display:inline-flex;align-items:center;gap:8px}
-.btn-p:hover,.btn-sub:hover{background:var(--hv-deep)}
-.btn-o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);border-radius:var(--radius-sm);padding:14px 28px;font-family:'Public Sans',sans-serif;font-size:15px;font-weight:600;cursor:pointer;transition:all .15s}
-.btn-o:hover{background:#fff;color:var(--ink);border-color:#fff}
-.btn-n{background:var(--ink);color:#fff;border:none;border-radius:var(--radius-sm);padding:13px 26px;font-family:'Public Sans',sans-serif;font-size:14px;font-weight:600;cursor:pointer;transition:background .15s}
-.btn-n:hover{background:var(--signal)}
+.logo-mark{width:38px;height:38px;flex-shrink:0;display:block}
+.logo-text strong{display:block;font-family:var(--head);font-size:17px;font-weight:800;letter-spacing:.14em;color:#fff;line-height:1.1}
+.logo-text span{font-size:10px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--hv)}
+.nav-links{display:flex;align-items:center;gap:2px;margin-left:auto}
+.nb{background:none;border:none;color:#fff;font-family:'Manrope',sans-serif;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:9px 13px;cursor:pointer}
+.nb:hover{color:var(--hv)}
+.nb.active{background:var(--hv);color:var(--ink)}
+.nav-tel{color:var(--hv);border:2px solid var(--hv);font-size:13px;font-weight:800;padding:7px 14px;text-decoration:none;letter-spacing:.03em}
+.nav-tel:hover{background:var(--hv);color:var(--ink)}
+.btn-p,.btn-sub,.btn-n,.btn-o,.btn-bk{font-family:'Manrope',sans-serif;font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:transform .12s,background .12s,color .12s}
+.btn-p,.btn-sub{background:var(--hv);color:var(--ink);border:2px solid var(--ink);padding:15px 28px}
+.btn-p:hover,.btn-sub:hover{background:#fff;transform:translate(-2px,-2px)}
+.btn-o{background:transparent;color:#fff;border:2px solid #fff;padding:15px 28px}
+.btn-o:hover{background:#fff;color:var(--ink)}
+.btn-n{background:var(--ink);color:#fff;border:2px solid var(--ink);padding:14px 26px}
+.btn-n:hover{background:var(--hv);color:var(--ink);transform:translate(-2px,-2px)}
 .btn-sub{padding:14px 28px}
-.btn-bk{background:none;border:1.5px solid var(--gray-light);color:var(--gray-dark);font-family:'Public Sans',sans-serif;font-size:14px;font-weight:600;padding:12px 22px;border-radius:var(--radius-sm);cursor:pointer;transition:all .15s}
+.btn-bk{background:transparent;border:2px solid var(--gray-light);color:var(--gray-dark);padding:12px 22px}
 .btn-bk:hover{border-color:var(--ink);color:var(--ink)}
 button:disabled{cursor:not-allowed}
-.sec{padding:88px 48px}
+.sec{padding:96px 48px}
 .inner{max-width:1100px;margin:0 auto}
-.lbl{font-size:14px;font-weight:600;color:var(--signal);margin-bottom:14px;display:flex;align-items:center;gap:10px}
-.lbl::before{content:'';width:10px;height:10px;background:var(--hv);border-radius:2px}
-.lbl-lt{color:var(--signal-light)}
-.h1{font-size:clamp(30px,4vw,48px);color:var(--ink);line-height:1.1;margin-bottom:18px}
+.lbl{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.lbl::before{content:'';width:28px;height:4px;background:var(--ink)}
+.lbl-lt{color:var(--hv)}
+.lbl-lt::before{background:var(--hv)}
+.h1{font-size:clamp(26px,3.4vw,42px);color:var(--ink);line-height:1.12;margin-bottom:20px}
 .h1-lt{color:#fff}
 .sub{font-size:17px;color:var(--gray-dark);line-height:1.7;max-width:620px}
-.sub-lt{color:rgba(255,255,255,.75)}
-.divider{height:1px;background:var(--gray-light);margin:0 48px}
-.hero{background:var(--ink);padding:96px 48px;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;inset:0;background:repeating-radial-gradient(circle at 82% 45%,transparent 0 58px,rgba(255,255,255,.055) 58px 59px)}
-.hero-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr;gap:64px;align-items:center;position:relative;z-index:1}
-.hero-badge{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.3);color:#fff;padding:7px 15px;border-radius:99px;font-size:13px;font-weight:500;margin-bottom:26px}
-.hero-badge::before{content:'';width:8px;height:8px;background:var(--hv);border-radius:50%}
-.hero h1{font-size:clamp(34px,4.6vw,58px);color:#fff;line-height:1.06;margin-bottom:22px;font-stretch:108%}
-.hero p{font-size:18px;color:rgba(255,255,255,.78);max-width:500px;margin:0 0 34px;line-height:1.65}
+.sub-lt{color:rgba(255,255,255,.78)}
+.divider{height:3px;background:var(--ink)}
+.pghead{background:var(--ink);padding:84px 48px 72px;position:relative;overflow:hidden;border-bottom:3px solid var(--hv)}
+.pghead .inner{position:relative;z-index:1}
+.pghead::after{content:'';position:absolute;right:-30px;bottom:-1px;width:340px;height:250px;background:var(--hv);clip-path:polygon(100% 0,100% 100%,0 100%)}
+.vh{background:var(--off-white);padding:72px max(48px,calc((100% - 1160px)/2)) 92px;display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.vh-tag{display:inline-block;background:var(--ink);color:var(--hv);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:8px 13px;margin-bottom:26px}
+.vh h1{font-size:clamp(28px,4.1vw,56px);line-height:1.1;margin-bottom:26px}
+.vh h1 em{font-style:normal;background:var(--hv);padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.vh p{font-size:18px;color:var(--gray-dark);max-width:520px;line-height:1.7;margin-bottom:34px}
 .hero-btns{display:flex;gap:14px;flex-wrap:wrap}
-.docket{background:#fff;color:var(--ink);border-radius:var(--radius);padding:6px 28px 24px;position:relative;box-shadow:var(--shadow-lg)}
-.docket::before{content:'';position:absolute;left:0;right:0;top:-1px;height:10px;background:radial-gradient(circle at 10px 0,var(--ink) 6px,transparent 7px) repeat-x;background-size:20px 10px}
-.dk-head{padding:24px 0 14px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.dk-head strong{font-family:var(--head);font-stretch:112%;font-weight:800;font-size:19px}
-.dk-head span{font-size:13px;color:var(--gray-dark)}
-.dk-row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px dashed var(--gray-light);font-size:15px}
-.dk-row span{color:var(--gray-dark)}
-.dk-row strong{text-align:right;font-weight:700}
-.dk-foot{padding-top:16px;font-size:13px;color:var(--gray-dark)}
-.trust{background:var(--ink-mid);padding:16px 48px;display:flex;align-items:center;justify-content:center;gap:12px 40px;flex-wrap:wrap}
-.ti{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:500;color:rgba(255,255,255,.9)}
-.tdot{width:8px;height:8px;background:var(--hv);flex-shrink:0;border-radius:2px}
-.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
-.card{background:#fff;border:1px solid var(--gray-light);border-radius:var(--radius);padding:32px 28px;transition:border-color .15s;cursor:pointer}
-.card:hover{border-color:var(--ink)}
-.card-icon{width:48px;height:48px;border-radius:var(--radius);background:var(--ink);color:var(--hv);display:flex;align-items:center;justify-content:center;margin-bottom:20px}
-.card h3{font-size:21px;color:var(--ink);margin-bottom:10px}
-.card p{font-size:15px;color:var(--gray-dark);line-height:1.65}
-.card-link{display:inline-block;margin-top:18px;font-size:14px;font-weight:700;color:var(--signal);border-bottom:2px solid var(--hv);padding-bottom:1px}
+.vh-meta{font-size:13px!important;font-weight:700;margin:28px 0 0!important;color:var(--ink)!important}
+.vh-peak{position:relative;aspect-ratio:1/1.02;width:100%;max-width:440px;justify-self:end}
+.vh-peak span{position:absolute;inset:0}
+.pk0{background:var(--ink);clip-path:polygon(50% 0,100% 100%,0 100%);transform:translate(18px,18px)}
+.pk1{background:var(--hv);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.pk2{background:var(--ink);clip-path:polygon(50% 42%,80% 100%,20% 100%)}
+.vh-peak b{position:absolute;bottom:5%;left:50%;transform:translateX(-50%);color:var(--hv);font-family:var(--head);font-weight:700;font-size:clamp(16px,2.6vw,28px);letter-spacing:.06em}
+.trust{background:var(--hv);border-block:3px solid var(--ink);padding:18px 48px;display:flex;align-items:center;justify-content:center;gap:12px 44px;flex-wrap:wrap}
+.ti{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.tdot{width:8px;height:8px;background:var(--ink);transform:rotate(45deg);flex-shrink:0}
+.rows{margin-top:44px;border-top:3px solid var(--ink)}
+.row{display:grid;grid-template-columns:90px 1fr 48px;gap:24px;align-items:center;padding:34px 8px;border-bottom:3px solid var(--ink);cursor:pointer;transition:background .15s,padding .15s}
+.row:hover{background:var(--hv);padding-left:22px}
+.row-n{font-family:var(--head);font-size:38px;font-weight:700;color:var(--gray-light)}
+.row:hover .row-n{color:var(--ink)}
+.row h3{font-size:clamp(19px,2.3vw,28px);margin-bottom:8px}
+.row p{max-width:620px;color:var(--gray-dark);line-height:1.65}
+.row-go{font-size:30px;font-weight:800;text-align:right}
+.why{background:var(--ink);padding:96px 48px}
+.why-p{font-size:16px;color:rgba(255,255,255,.76);line-height:1.8;margin-bottom:30px}
+.why .mini-stats{gap:0;border:2px solid var(--hv)}
+.why .mini-stat{background:transparent;border:1px solid rgba(198,241,53,.35)}
+.why .mini-stat .mn{color:var(--hv)}
+.why .mini-stat .ml{color:rgba(255,255,255,.78)}
+.cta{background:var(--hv);padding:84px 48px;text-align:center;border-top:3px solid var(--ink)}
+.cta h2{font-size:clamp(26px,4vw,46px);color:var(--ink);margin-bottom:16px;line-height:1.12}
+.cta p{font-size:16px;color:var(--ink);max-width:520px;margin:0 auto 32px;line-height:1.7;font-weight:500}
+.cta .btn-bk{border-color:var(--ink);color:var(--ink)}
+.cta .btn-bk:hover{background:var(--ink);color:#fff}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.about-vis{background:var(--ink);border-radius:var(--radius);height:420px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.about-vis::before{content:'';position:absolute;inset:0;background:repeating-radial-gradient(circle at 50% 50%,transparent 0 44px,rgba(255,255,255,.07) 44px 45px)}
+.about-vis{background:var(--hv);border:3px solid var(--ink);box-shadow:10px 10px 0 var(--ink);height:420px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.about-vis::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent 0 18px,rgba(17,19,21,.09) 18px 20px)}
 .av-inner{text-align:center;position:relative;z-index:1}
-.av-year{font-family:var(--head);font-stretch:118%;font-size:96px;font-weight:900;color:var(--hv);line-height:1;display:block}
-.av-sub{font-size:15px;color:rgba(255,255,255,.75)}
-.av-badge{position:absolute;bottom:-18px;right:-18px;background:var(--hv);border-radius:var(--radius);padding:16px 22px}
-.av-badge strong{display:block;font-family:var(--head);font-stretch:112%;font-size:28px;font-weight:800;color:var(--ink)}
-.av-badge span{font-size:13px;color:var(--ink);font-weight:600}
+.av-year{font-family:var(--head);font-size:clamp(54px,8vw,92px);font-weight:800;color:var(--ink);line-height:1;display:block}
+.av-sub{font-size:14px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+.av-badge{position:absolute;bottom:-26px;right:-12px;background:var(--ink);padding:16px 22px}
+.av-badge strong{display:block;font-family:var(--head);font-size:24px;font-weight:700;color:var(--hv)}
+.av-badge span{font-size:13px;color:#fff;font-weight:700}
 .vals{display:flex;flex-direction:column;gap:16px;margin-top:28px}
 .val{display:flex;gap:13px;align-items:flex-start}
-.val-check{width:22px;height:22px;border-radius:50%;background:var(--success-bg);border:1.5px solid var(--success);display:flex;align-items:center;justify-content:center;font-size:11px;flex-shrink:0;margin-top:2px;color:var(--success)}
-.val strong{font-size:15px;font-weight:700;color:var(--ink);display:block;margin-bottom:2px}
+.val-check{width:24px;height:24px;background:var(--ink);display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;margin-top:1px;color:var(--hv);font-weight:800}
+.val strong{font-size:15px;font-weight:800;color:var(--ink);display:block;margin-bottom:2px}
 .val span{font-size:14px;color:var(--gray-dark);line-height:1.6}
-.team-card{background:#fff;border:1px solid var(--gray-light);border-radius:var(--radius);overflow:hidden}
-.team-av{display:flex;align-items:center;justify-content:center;font-family:var(--head);font-stretch:118%;font-weight:900}
+.team-card{background:#fff;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);overflow:hidden}
+.team-av{display:flex;align-items:center;justify-content:center;font-family:var(--head);font-weight:800}
 .team-info h4{font-size:17px;color:var(--ink)}
-.team-info .role{font-size:14px;color:var(--signal);font-weight:700;margin:4px 0 10px}
+.team-info .role{font-size:12px;color:var(--ink);font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:6px 0 12px;background:var(--hv);display:inline-block;padding:3px 9px}
 .team-info p{font-size:14px;color:var(--gray-dark);line-height:1.7}
-.pc-hero{background:var(--ink);padding:76px 48px;border-bottom:4px solid var(--hv)}
+.pc-hero{background:var(--ink);padding:80px 48px;border-bottom:4px solid var(--hv)}
 .pc-hi{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.pc-hi h2{font-size:clamp(28px,3.8vw,44px);color:#fff;margin-bottom:14px;line-height:1.1}
-.pc-hi>div>p{font-size:16px;color:rgba(255,255,255,.75);line-height:1.7;margin-bottom:26px}
+.pc-hi h2{font-size:clamp(26px,3.4vw,40px);color:#fff;margin-bottom:16px;line-height:1.12}
+.pc-hi>div>p{font-size:16px;color:rgba(255,255,255,.78);line-height:1.7;margin-bottom:26px}
 .pc-pills{display:flex;flex-wrap:wrap;gap:8px}
-.pc-pill{border:1px solid rgba(255,255,255,.3);color:rgba(255,255,255,.9);padding:6px 14px;border-radius:99px;font-size:13px;font-weight:500}
-.pc-card{background:#fff;border-radius:var(--radius);padding:32px;box-shadow:var(--shadow-lg)}
-.pc-card h3{font-size:20px;color:var(--ink);margin-bottom:8px}
+.pc-pill{border:2px solid var(--hv);color:var(--hv);padding:5px 12px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.pc-card{background:#fff;border:3px solid var(--ink);padding:32px;box-shadow:8px 8px 0 var(--hv)}
+.pc-card h3{font-size:19px;color:var(--ink);margin-bottom:8px}
 .pc-card>p{font-size:14px;color:var(--gray-dark);margin-bottom:22px}
 .pc-steps{display:flex;flex-direction:column;gap:12px;margin-bottom:24px}
-.pc-step{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--gray-dark)}
-.pc-sn{width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--hv);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.tabs{background:#fff;border-bottom:1px solid var(--gray-light);padding:0 48px;display:flex;overflow-x:auto}
-.tab-btn{background:none;border:none;font-family:'Public Sans',sans-serif;font-size:15px;font-weight:600;padding:17px 22px;cursor:pointer;color:var(--gray-mid);border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap}
-.tab-btn.active{color:var(--ink);border-bottom-color:var(--hv)}
+.pc-step{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;color:var(--gray-dark)}
+.pc-sn{width:28px;height:28px;background:var(--ink);color:var(--hv);font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.tabs{background:#fff;border-bottom:3px solid var(--ink);padding:0 48px;display:flex;overflow-x:auto}
+.tab-btn{background:none;border:none;font-family:'Manrope',sans-serif;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:18px 22px;cursor:pointer;color:var(--gray-mid);white-space:nowrap}
+.tab-btn.active{background:var(--hv);color:var(--ink)}
 .tab-btn:hover:not(.active){color:var(--ink)}
-.form-wrap{background:#fff;border:1px solid var(--gray-light);border-radius:var(--radius);box-shadow:var(--shadow-lg);overflow:hidden;margin-top:40px}
+.form-wrap{background:#fff;border:3px solid var(--ink);box-shadow:var(--shadow-lg);overflow:hidden;margin-top:40px}
 .form-hdr{background:var(--ink);padding:24px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.form-hdr h3{color:#fff;font-size:19px}
-.form-hdr p{color:rgba(255,255,255,.7);font-size:13px;margin-top:3px}
+.form-hdr h3{color:#fff;font-size:17px}
+.form-hdr p{color:rgba(255,255,255,.72);font-size:13px;margin-top:4px}
 .prog{display:flex;gap:6px}
-.prog-pip{height:5px;width:34px;border-radius:3px;background:rgba(255,255,255,.2);transition:background .3s}
-.prog-pip.done{background:var(--signal-light)}
+.prog-pip{height:6px;width:34px;background:rgba(255,255,255,.2);transition:background .3s}
+.prog-pip.done{background:#8FA82A}
 .prog-pip.active{background:var(--hv)}
 .form-body{padding:32px}
 .fg{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .fg-full{grid-column:1/-1}
 .fgrp{display:flex;flex-direction:column;gap:5px}
-label{font-size:14px;font-weight:600;color:var(--ink)}
+label{font-size:13px;font-weight:800;color:var(--ink);letter-spacing:.02em}
 label .req{color:var(--error)}
-input,select,textarea{font-family:'Public Sans',sans-serif;font-size:15px;padding:11px 14px;border:1.5px solid var(--gray-light);border-radius:var(--radius-sm);background:#fff;color:var(--text);transition:border-color .15s,box-shadow .15s;outline:none;width:100%}
-input:focus,select:focus,textarea:focus{border-color:var(--signal);box-shadow:0 0 0 3px rgba(28,110,164,.22)}
-input.ferr-i{border-color:var(--error)}
-.ferr{font-size:13px;color:var(--error)}
+input,select,textarea{font-family:'Manrope',sans-serif;font-size:15px;padding:11px 14px;border:2px solid var(--ink);border-radius:0;background:#fff;color:var(--text);outline:none;width:100%}
+input:focus,select:focus,textarea:focus{box-shadow:0 0 0 3px var(--hv)}
+input.ferr-i,textarea.ferr-i,select.ferr-i{border-color:var(--error)}
+.ferr{font-size:13px;color:var(--error);font-weight:600}
 textarea{resize:vertical;min-height:80px}
-.info-b{background:var(--signal-pale);border-left:4px solid var(--signal);border-radius:var(--radius-sm);padding:12px 14px;font-size:14px;color:var(--ink);margin-bottom:22px}
-.upload-z{border:2px dashed var(--gray-mid);border-radius:var(--radius);padding:30px;text-align:center;cursor:pointer;transition:all .15s;background:var(--off-white)}
-.upload-z:hover,.upload-z.drag{border-color:var(--signal);background:var(--signal-pale)}
-.upload-z h4{font-size:15px;color:var(--ink);margin:10px 0 5px}
+.info-b{background:var(--signal-pale);border-left:6px solid var(--ink);padding:12px 14px;font-size:14px;color:var(--ink);margin-bottom:22px}
+.upload-z{border:2px dashed var(--ink);padding:30px;text-align:center;cursor:pointer;transition:background .15s;background:#fff}
+.upload-z:hover,.upload-z.drag{background:var(--signal-pale)}
+.upload-z h4{font-size:14px;color:var(--ink);margin:10px 0 5px}
 .upload-z p{font-size:13px;color:var(--gray-mid)}
 .upload-z input{display:none}
-.up-file{display:flex;align-items:center;justify-content:space-between;background:var(--success-bg);border:1.5px solid var(--success);border-radius:var(--radius-sm);padding:11px 14px;margin-top:10px}
-.up-file span{font-size:14px;color:var(--success);font-weight:600}
-.up-rem{background:none;border:none;color:var(--error);cursor:pointer;font-size:18px}
-.consent-b{background:var(--signal-pale);border-left:4px solid var(--signal);border-radius:var(--radius-sm);padding:22px;margin-top:18px}
-.consent-b h4{font-size:15px;color:var(--ink);margin-bottom:8px}
+.up-file{display:flex;align-items:center;justify-content:space-between;background:var(--success-bg);border:2px solid var(--success);padding:11px 14px;margin-top:10px}
+.up-file span{font-size:14px;color:var(--success);font-weight:700}
+.up-rem{background:none;border:none;color:var(--error);cursor:pointer;font-size:20px}
+.consent-b{background:var(--signal-pale);border-left:6px solid var(--ink);padding:22px;margin-top:18px}
+.consent-b h4{font-size:14px;color:var(--ink);margin-bottom:8px}
 .consent-b>p{font-size:14px;color:var(--gray-dark);line-height:1.7;margin-bottom:14px}
 .chk-row{display:flex;align-items:flex-start;gap:10px;margin-bottom:10px}
-.chk-row input[type=checkbox]{width:16px;height:16px;margin-top:2px;accent-color:var(--signal);flex-shrink:0}
-.chk-row label{font-size:14px;font-weight:400;color:var(--gray-dark);cursor:pointer}
-.form-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 32px;border-top:1px solid var(--gray-light);background:var(--off-white)}
-.status-search{background:#fff;border:1px solid var(--gray-light);border-radius:var(--radius);padding:26px;display:flex;gap:12px;align-items:flex-end;margin-top:32px}
-.status-res{background:#fff;border:1px solid var(--gray-light);border-radius:var(--radius);padding:26px;margin-top:18px}
+.chk-row input[type=checkbox]{width:18px;height:18px;margin-top:2px;accent-color:var(--ink);flex-shrink:0;padding:0}
+.chk-row label{font-size:14px;font-weight:500;color:var(--gray-dark);cursor:pointer;letter-spacing:0}
+.form-nav{display:flex;justify-content:space-between;align-items:center;padding:18px 32px;border-top:3px solid var(--ink);background:var(--off-white)}
+.status-search{background:#fff;border:3px solid var(--ink);padding:26px;display:flex;gap:12px;align-items:flex-end;margin-top:32px}
+.status-res{background:#fff;border:3px solid var(--ink);padding:26px;margin-top:18px;box-shadow:6px 6px 0 var(--hv)}
 .tl-item{display:flex;gap:14px;margin-bottom:22px}
-.tl-dot{width:14px;height:14px;border-radius:50%;flex-shrink:0;margin-top:3px;position:relative}
+.tl-dot{width:14px;height:14px;flex-shrink:0;margin-top:3px;position:relative}
 .tl-dot::after{content:'';position:absolute;left:50%;top:100%;transform:translateX(-50%);width:2px;height:28px;background:var(--gray-light)}
 .tl-item:last-child .tl-dot::after{display:none}
 .tl-dot.done{background:var(--success)}
-.tl-dot.active{background:var(--hv);box-shadow:0 0 0 4px rgba(246,197,21,.3)}
+.tl-dot.active{background:var(--hv);outline:3px solid var(--ink)}
 .tl-dot.pend{background:var(--gray-light)}
-.tl-txt h4{font-size:15px;font-weight:700}
+.tl-txt h4{font-size:14px;font-weight:700}
 .tl-txt p{font-size:14px;color:var(--gray-mid);margin-top:2px}
-.sbadge{display:inline-block;padding:4px 11px;border-radius:99px;font-size:12px;font-weight:700}
+.sbadge{display:inline-block;padding:4px 11px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .sbadge.complete{background:var(--success-bg);color:var(--success)}
-.sbadge.processing{background:#FFF3C4;color:#7A5B00}
+.sbadge.processing{background:var(--hv);color:var(--ink)}
 .sbadge.pending{background:var(--gray-light);color:var(--gray-dark)}
 .adm-bar{background:var(--ink);padding:20px 32px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.adm-bar h2{color:#fff;font-size:19px}
-.adm-bar span{color:rgba(255,255,255,.7);font-size:13px}
+.adm-bar h2{color:#fff;font-size:17px}
+.adm-bar span{color:rgba(255,255,255,.72);font-size:13px}
 .adm-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:24px 32px}
-.stat-c{background:var(--off-white);border-radius:var(--radius);padding:20px}
-.stat-c .sn{font-family:var(--head);font-stretch:110%;font-size:30px;font-weight:800;color:var(--ink)}
-.stat-c .sl{font-size:13px;color:var(--gray-mid);margin-top:3px}
+.stat-c{background:#fff;border:2px solid var(--ink);padding:20px}
+.stat-c .sn{font-family:var(--head);font-size:28px;font-weight:700;color:var(--ink)}
+.stat-c .sl{font-size:13px;color:var(--gray-mid);margin-top:3px;font-weight:600}
 .tbl-wrap{padding:0 32px 32px}
 .tbl-ctrl{display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap}
-.ts{flex:1;max-width:280px;padding:9px 13px;border:1.5px solid var(--gray-light);border-radius:var(--radius-sm);font-family:'Public Sans',sans-serif;font-size:14px;outline:none}
-.tf{padding:9px 13px;border:1.5px solid var(--gray-light);border-radius:var(--radius-sm);font-family:'Public Sans',sans-serif;font-size:14px;background:#fff;cursor:pointer;outline:none;width:auto}
+.ts{flex:1;max-width:280px;padding:9px 13px;border:2px solid var(--ink);font-family:'Manrope',sans-serif;font-size:14px;outline:none}
+.tf{padding:9px 13px;border:2px solid var(--ink);font-family:'Manrope',sans-serif;font-size:14px;background:#fff;cursor:pointer;outline:none;width:auto}
 table{width:100%;border-collapse:collapse;font-size:14px}
-th{text-align:left;padding:10px 13px;font-size:13px;font-weight:700;color:var(--gray-dark);border-bottom:2px solid var(--ink);background:var(--off-white)}
+th{text-align:left;padding:11px 13px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--ink)}
 td{padding:12px 13px;border-bottom:1px solid var(--gray-light);vertical-align:middle}
 tr:hover td{background:var(--signal-pale)}
-.abtn{background:none;border:1.5px solid var(--gray-light);border-radius:var(--radius-sm);padding:5px 11px;font-family:'Public Sans',sans-serif;font-size:13px;font-weight:600;cursor:pointer;color:var(--ink);transition:all .15s}
-.abtn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.abtn{background:none;border:2px solid var(--ink);padding:5px 11px;font-family:'Manrope',sans-serif;font-size:12px;font-weight:800;cursor:pointer;color:var(--ink)}
+.abtn:hover{background:var(--ink);color:var(--hv)}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:48px}
 .ci{display:flex;gap:14px;align-items:flex-start}
-.ci-icon{width:44px;height:44px;border-radius:var(--radius);background:var(--ink);color:var(--hv);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.ci strong{display:block;font-size:15px;font-weight:700;color:var(--ink);margin-bottom:3px}
-.ci p{font-size:14px;color:var(--gray-dark);line-height:1.6}
-.cf{background:#fff;border:1px solid var(--gray-light);border-radius:var(--radius);padding:32px;box-shadow:var(--shadow-lg)}
-.cf h3{font-size:21px;color:var(--ink);margin-bottom:22px}
+.ci-icon{width:46px;height:46px;background:var(--ink);color:var(--hv);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ci strong{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin-bottom:3px}
+.ci p{font-size:15px;color:var(--gray-dark);line-height:1.6;font-weight:600}
+.cf{background:#fff;border:3px solid var(--ink);padding:32px;box-shadow:var(--shadow-lg)}
+.cf h3{font-size:19px;color:var(--ink);margin-bottom:22px}
 .success-sc{text-align:center;padding:72px 40px;max-width:500px;margin:0 auto}
-.s-icon{width:72px;height:72px;border-radius:50%;background:var(--success-bg);border:2px solid var(--success);color:var(--success);display:flex;align-items:center;justify-content:center;font-size:30px;margin:0 auto 22px}
-.success-sc h2{font-size:30px;color:var(--ink);margin-bottom:12px}
+.s-icon{width:72px;height:72px;background:var(--hv);border:3px solid var(--ink);color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:800;margin:0 auto 22px}
+.success-sc h2{font-size:28px;color:var(--ink);margin-bottom:12px}
 .success-sc p{color:var(--gray-dark);font-size:15px;line-height:1.7;margin-bottom:8px}
-.ref-b{background:var(--signal-pale);border-radius:var(--radius);padding:18px;margin:22px 0}
-.ref-b span{font-size:13px;color:var(--gray-dark);display:block;margin-bottom:4px;font-weight:600}
+.ref-b{background:var(--signal-pale);border:2px solid var(--ink);padding:18px;margin:22px 0}
+.ref-b span{font-size:12px;color:var(--gray-dark);display:block;margin-bottom:4px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
 .ref-b strong{font-size:21px;color:var(--ink);font-family:monospace;letter-spacing:.08em}
-footer{background:var(--ink);padding:60px 48px 26px;border-top:4px solid var(--hv)}
+footer{background:var(--ink);padding:64px 48px 26px;border-top:4px solid var(--hv)}
 .ft-inner{max-width:1100px;margin:0 auto}
-.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:44px;margin-bottom:44px}
-.ft-brand p{font-size:14px;color:rgba(255,255,255,.7);line-height:1.7;margin-top:12px;max-width:260px}
-.ft-brand .logo-mark{outline:1px solid rgba(255,255,255,.25)}
-.ft-brand .logo-text strong{color:#fff}
-.ft-col h4{font-size:15px;font-weight:700;color:#fff;margin-bottom:14px}
-.ft-col a{display:block;font-size:14px;color:rgba(255,255,255,.7);text-decoration:none;margin-bottom:9px;cursor:pointer;transition:color .15s}
+.ft-word{max-width:1100px;margin:0 auto 44px;font-family:var(--head);font-weight:800;font-size:clamp(56px,16vw,190px);line-height:.9;letter-spacing:-.04em;color:var(--hv);overflow:hidden;user-select:none}
+.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:44px;margin-bottom:44px}
+.ft-brand p{font-size:14px;color:rgba(255,255,255,.72);line-height:1.7;margin-top:12px;max-width:270px}
+.ft-col h4{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--hv);margin-bottom:14px}
+.ft-col a{display:block;font-size:14px;color:rgba(255,255,255,.78);text-decoration:none;margin-bottom:9px;cursor:pointer}
 .ft-col a:hover{color:var(--hv)}
-.ft-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
-.ft-bottom p{font-size:13px;color:rgba(255,255,255,.65)}
+.ft-bottom{border-top:1px solid rgba(255,255,255,.18);padding-top:22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.ft-bottom p{font-size:13px;color:rgba(255,255,255,.68)}
 .ft-badges{display:flex;gap:8px;flex-wrap:wrap}
-.ft-badge{font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px;border:1px solid rgba(255,255,255,.3);color:rgba(255,255,255,.85)}
+.ft-badge{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border:1px solid var(--hv);color:var(--hv)}
 .mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.mini-stat{background:#fff;border:1px solid var(--gray-light);border-radius:var(--radius);padding:22px 18px}
-.mini-stat .mn{font-family:var(--head);font-stretch:110%;font-size:28px;font-weight:800;color:var(--ink);margin-bottom:6px}
+.mini-stat{background:#fff;border:2px solid var(--ink);padding:24px 18px}
+.mini-stat .mn{font-family:var(--head);font-size:24px;font-weight:700;color:var(--ink);margin-bottom:6px}
 .mini-stat .ml{font-size:14px;color:var(--gray-dark);line-height:1.5}
-.tline{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;border-top:2px solid var(--ink)}
-.jr{position:relative;padding-top:24px}
-.jr::before{content:'';position:absolute;top:-9px;left:0;width:16px;height:16px;border-radius:50%;background:var(--hv);border:2px solid var(--ink)}
-.jr-y{font-family:var(--head);font-stretch:112%;font-weight:800;font-size:30px;color:var(--ink);margin-bottom:6px}
-.jr h4{font-size:17px;color:var(--ink);margin-bottom:8px}
+.svc{display:grid;grid-template-columns:90px 1fr 1fr;gap:32px;padding:44px 0;border-top:3px solid var(--ink)}
+.svc:last-child{border-bottom:3px solid var(--ink)}
+.svc-n{font-family:var(--head);font-size:44px;font-weight:800;color:var(--hv);-webkit-text-stroke:2px var(--ink)}
+.tagp{display:inline-block;background:var(--hv);border:2px solid var(--ink);padding:3px 10px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+.svc h3{font-size:clamp(22px,2.6vw,30px);margin-bottom:12px}
+.svc p{color:var(--gray-dark);line-height:1.75;margin-bottom:22px}
+.svc-pts{list-style:none;border:3px solid var(--ink);background:var(--off-white);align-self:start}
+.svc-pts li{padding:12px 16px;border-bottom:1px solid var(--gray-light);font-size:14px;font-weight:600;display:flex;gap:10px}
+.svc-pts li:last-child{border-bottom:none}
+.svc-pts li::before{content:'';width:8px;height:8px;background:var(--ink);transform:rotate(45deg);margin-top:7px;flex-shrink:0}
+.tline{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;border-top:4px solid var(--ink)}
+.jr{position:relative;padding-top:28px}
+.jr::before{content:'';position:absolute;top:-12px;left:0;width:20px;height:20px;background:var(--hv);border:3px solid var(--ink)}
+.jr-y{font-family:var(--head);font-weight:800;font-size:28px;color:var(--ink);margin-bottom:6px}
+.jr h4{font-size:15px;color:var(--ink);margin-bottom:8px}
 .jr p{font-size:15px;color:var(--gray-dark);line-height:1.7}
 .how{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
-.how-s{background:#fff;border:1px solid var(--gray-light);border-radius:var(--radius);padding:26px 22px}
+.how-s{background:#fff;border:2px solid var(--ink);padding:26px 22px}
 .how-s .pc-sn{margin-bottom:16px}
-.how-s h4{font-size:17px;color:var(--ink);margin-bottom:8px}
+.how-s h4{font-size:15px;color:var(--ink);margin-bottom:8px}
 .how-s p{font-size:14px;color:var(--gray-dark);line-height:1.65}
-.exp{background:var(--off-white);border:1px solid var(--gray-light);border-radius:var(--radius);padding:30px}
-.exp h3{font-size:21px;color:var(--ink);margin-bottom:16px}
+.exp{background:#fff;border:3px solid var(--ink);padding:30px}
+.exp h3{font-size:19px;color:var(--ink);margin-bottom:18px}
 .exp div{display:flex;gap:10px;margin-bottom:12px;font-size:15px;color:var(--gray-dark);line-height:1.55}
-.exp div span{color:var(--success);font-weight:700}
+.exp div span{background:var(--hv);color:var(--ink);font-weight:800;width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;font-size:12px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media (max-width:900px){
-nav{padding:10px 20px;height:auto;flex-wrap:wrap;gap:2px}
-.nav-links{width:100%;overflow-x:auto;margin:0 -8px}
-.nb{padding:12px 10px 9px;white-space:nowrap}
-.hero,.sec{padding:64px 24px}
-.hero-grid{grid-template-columns:1fr;gap:44px}
+nav{padding:10px 20px;height:auto;flex-wrap:wrap;gap:6px}
+.nav-tel{display:none}
+.nav-links{width:100%;overflow-x:auto;margin:0 -6px}
+.nb{white-space:nowrap}
+.sec,.why,.cta{padding:64px 24px}
+.pghead{padding:60px 24px 56px}
+.pghead::after{width:150px;height:110px}
+.vh{grid-template-columns:1fr;padding:56px 24px 72px;gap:48px}
+.vh-peak{justify-self:start;max-width:300px}
 .pc-hero{padding:60px 24px}
 .trust{padding:16px 24px}
-.divider{margin:0 24px}
-.cards3,.ft-grid{grid-template-columns:1fr}
+.ft-grid,.svc{grid-template-columns:1fr}
+.row{grid-template-columns:52px 1fr 24px;gap:14px}
+.row-n{font-size:26px}
 .g2,.pc-hi,.contact-grid{grid-template-columns:1fr;gap:40px}
 .about-vis{height:260px}
-.av-badge{bottom:-14px;right:14px}
 .adm-stats,.mini-stats{grid-template-columns:1fr 1fr}
 .fg{grid-template-columns:1fr}
 .form-body{padding:22px 18px}
@@ -247,6 +275,7 @@ nav{padding:10px 20px;height:auto;flex-wrap:wrap;gap:2px}
 .tabs{padding:0 12px}
 .team-card{grid-template-columns:1fr!important}
 .tline,.how{grid-template-columns:1fr}
+footer{padding:48px 24px 24px}
 }
 </style>
 </head>
@@ -263,7 +292,7 @@ const { useState } = React;
  * of entropy) instead of a small sequential/random number.
  */
 const Mark = () => (
-  <svg className="logo-mark" viewBox="0 0 44 44" role="img" aria-label="Core Workforce"><rect width="44" height="44" rx="8" fill="#0B2A3C"/><circle cx="22" cy="22" r="14" fill="none" stroke="#8CC0E0" strokeWidth="2"/><circle cx="22" cy="22" r="7" fill="#F6C515"/></svg>
+  <svg className="logo-mark" viewBox="0 0 44 44" role="img" aria-label="Vertex Workforce"><rect width="44" height="44" fill="#111315"/><path d="M6 37L22 7l16 30z" fill="#C6F135"/><path d="M15 37l7-14 7 14z" fill="#111315"/></svg>
 );
 const ICO = {
   people:<><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14.5c2.4 0 4 1.8 4 4.5"/></>,
@@ -280,7 +309,7 @@ const genRef = () => {
   crypto.getRandomValues(buf);
   let s = '';
   for (let i = 0; i < 8; i++) s += chars[buf[i] % chars.length];
-  return `CWF-${new Date().getFullYear()}-${s}`;
+  return `VWF-${new Date().getFullYear()}-${s}`;
 };
 
 /* ── NAV ── */
@@ -290,11 +319,12 @@ function Nav({ page, setPage }) {
     <nav>
       <div className="logo" onClick={() => setPage('home')}>
         <Mark/>
-        <div className="logo-text"><strong>Core Workforce</strong><span>Warehouse &amp; Logistics</span></div>
+        <div className="logo-text"><strong>VERTEX</strong><span>Workforce</span></div>
       </div>
       <div className="nav-links">
         {links.map(([id,lbl]) => <button key={id} className={`nb${page===id?' active':''}`} onClick={() => setPage(id)}>{lbl}</button>)}
       </div>
+      <a className="nav-tel" href="tel:0432012042">0432 012 042</a>
     </nav>
   );
 }
@@ -302,93 +332,84 @@ function Nav({ page, setPage }) {
 /* ── HOME ── */
 function Home({ setPage }) {
   return (<>
-    <div className="hero">
-      <div className="hero-grid">
-        <div>
-          <div className="hero-badge">Established 2021 in Sydney</div>
-          <h1>Reliable people for the work that keeps Sydney and Melbourne moving</h1>
-          <p>Core Workforce supplies background-checked warehouse and logistics workers to employers across Sydney and Melbourne. Over 2,000 people placed since 2021.</p>
-          <div className="hero-btns">
-            <button className="btn-p" onClick={() => setPage('jobs')}>Find Work →</button>
-            <button className="btn-o" onClick={() => setPage('contact')}>Hire Staff</button>
-          </div>
+    <section className="vh">
+      <div>
+        <div className="vh-tag">Est. 2019 · Penrith, NSW</div>
+        <h1>Reliable people for the work that keeps Sydney, Melbourne &amp; Queensland <em>moving</em></h1>
+        <p>Vertex Workforce supplies background-checked warehouse and logistics workers to employers across Sydney, Melbourne and Queensland. Over 2,000 people placed since 2019.</p>
+        <div className="hero-btns">
+          <button className="btn-p" onClick={() => setPage('jobs')}>Find Work →</button>
+          <button className="btn-n" onClick={() => setPage('contact')}>Hire Staff</button>
         </div>
-        <div className="docket">
-          <div className="dk-head"><strong>Core Workforce</strong><span>Company details</span></div>
-          {[['Established','2021'],['Employees placed','2,000+'],['Operating in','Sydney and Melbourne'],['Head office','St Marys NSW'],['Owner','James Burgess']].map(([l,v]) => (
-            <div className="dk-row" key={l}><span>{l}</span><strong>{v}</strong></div>
-          ))}
-          <div className="dk-foot">ABN 86 648 812 668</div>
-        </div>
+        <p className="vh-meta">Owned &amp; operated by Noah Clark · ABN 74 694 508 711</p>
       </div>
-    </div>
+      <div className="vh-peak" aria-hidden="true"><span className="pk0"/><span className="pk1"/><span className="pk2"/><b>2019</b></div>
+    </section>
 
     <div className="trust">
-      {['Established 2021','Privacy Act compliant','Fair Work compliant','ABN 86 648 812 668'].map(t => (
+      {['Established 2019','Privacy Act compliant','Fair Work compliant','ABN 74 694 508 711'].map(t => (
         <div className="ti" key={t}><div className="tdot"/>{t}</div>
       ))}
     </div>
 
-    <div className="sec" style={{background:'var(--white)'}}>
+    <section className="sec">
       <div className="inner">
         <div className="lbl">What We Do</div>
-        <div className="h1">Staffing Built for Warehouses</div>
+        <div className="h1">Staffing built for warehouses</div>
         <p className="sub">From pick-and-pack to forklift operations, we specialise exclusively in warehouse and logistics staffing — so we understand your environment better than anyone.</p>
-        <div className="cards3" style={{marginTop:44}}>
+        <div className="rows">
           {[
-            {icon:<Ico n="people"/>,title:'Labour Hire',desc:'Casual, temp, and permanent warehouse workers. Pre-screened, trained, and ready to start. Available across all major metro areas.', page:'services'},
-            {icon:<Ico n="shield"/>,title:'Compliance',desc:"We handle right-to-work verification, onboarding documentation, WHS inductions, and ongoing compliance monitoring so you don't have to.", page:'services'},
-          ].map(s => (
-            <div className="card" key={s.title} onClick={() => setPage(s.page)}>
-              <div className="card-icon">{s.icon}</div>
-              <h3>{s.title}</h3><p>{s.desc}</p>
-              <span className="card-link">Learn more →</span>
+            {title:'Labour Hire',desc:'Casual, temp, and permanent warehouse workers. Pre-screened, trained, and ready to start. Available across all major metro areas.'},
+            {title:'Compliance',desc:"We handle right-to-work verification, onboarding documentation, WHS inductions, and ongoing compliance monitoring so you don't have to."},
+          ].map((s,i) => (
+            <div className="row" key={s.title} onClick={() => setPage('services')}>
+              <span className="row-n">0{i+1}</span>
+              <div><h3>{s.title}</h3><p>{s.desc}</p></div>
+              <span className="row-go">→</span>
             </div>
           ))}
         </div>
       </div>
-    </div>
+    </section>
 
-    <div className="divider"/>
-
-    <div className="sec">
+    <section className="why">
       <div className="inner g2">
         <div>
-          <div className="lbl">Why Choose Us</div>
-          <div className="h1">We Only Do Warehouses. That's Our Edge.</div>
-          <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8,marginBottom:28}}>Core Workforce has been placing people into warehouse and logistics work since 2021. James Burgess owns the business and runs it himself, so when you call, you talk to the person making the decisions.</p>
-          <button className="btn-n" onClick={() => setPage('about')}>Our Story →</button>
+          <div className="lbl lbl-lt">Why Choose Us</div>
+          <div className="h1 h1-lt">We only do warehouses. That's our edge.</div>
+          <p className="why-p">Vertex Workforce has been placing people into warehouse and logistics work since 2019. Noah Clark owns the business and runs it himself, so when you call, you talk to the person making the decisions.</p>
+          <button className="btn-p" onClick={() => setPage('about')}>Our Story →</button>
         </div>
         <div className="mini-stats">
-          {[['2,000+','Employees staffed and placed'],['2021','Established in Sydney'],['2 cities','Sydney and Melbourne'],['St Marys','Head office, NSW 2760']].map(([n,l]) => (
+          {[['2,000+','Employees staffed and placed'],['2019','Established in Sydney'],['3 regions','Sydney, Melbourne and Queensland'],['Penrith','Head office, NSW 2750']].map(([n,l]) => (
             <div className="mini-stat" key={l}><div className="mn">{n}</div><div className="ml">{l}</div></div>
           ))}
         </div>
       </div>
-    </div>
+    </section>
 
-    <div className="sec" style={{background:'var(--ink)',textAlign:'center'}}>
+    <section className="cta">
       <div className="inner">
-        <div className="lbl lbl-lt">Ready to Get Started?</div>
-        <h2 style={{fontFamily:"var(--head)",fontSize:'clamp(26px,4vw,42px)',color:'var(--white)',marginBottom:14}}>Need Reliable Warehouse Staff?</h2>
-        <p style={{fontSize:16,color:'rgba(255,255,255,0.6)',maxWidth:500,margin:'0 auto 32px',lineHeight:1.7}}>Whether you're an employer looking for staff or a worker starting a new role, we've got you covered.</p>
+        <div className="lbl" style={{justifyContent:'center'}}>Ready to Get Started?</div>
+        <h2>Need reliable warehouse staff?</h2>
+        <p>Whether you're an employer looking for staff or a worker starting a new role, we've got you covered.</p>
         <div style={{display:'flex',gap:14,justifyContent:'center',flexWrap:'wrap'}}>
-          <button className="btn-p" onClick={() => setPage('contact')}>Get in Touch</button>
-          <button className="btn-o" onClick={() => setPage('jobs')}>Find Work</button>
+          <button className="btn-n" onClick={() => setPage('contact')}>Get in Touch</button>
+          <button className="btn-bk" onClick={() => setPage('jobs')}>Find Work</button>
         </div>
       </div>
-    </div>
+    </section>
   </>);
 }
 
 /* ── ABOUT ── */
 function About({ setPage }) {
   return (<>
-    <div className="sec" style={{background:'var(--ink)',paddingBottom:64}}>
+    <div className="sec pghead">
       <div className="inner">
         <div className="lbl lbl-lt">About Us</div>
-        <div className="h1 h1-lt">Established 2021. Based in Sydney.</div>
-        <p className="sub sub-lt">Core Workforce has staffed Sydney and Melbourne businesses since 2021. This website is the next step.</p>
+        <div className="h1 h1-lt">Established 2019. Based in Sydney.</div>
+        <p className="sub sub-lt">Vertex Workforce has staffed Sydney, Melbourne and Queensland businesses since 2019. This website is the next step.</p>
       </div>
     </div>
 
@@ -397,7 +418,7 @@ function About({ setPage }) {
         <div style={{position:'relative'}}>
           <div className="about-vis">
             <div className="av-inner">
-              <span className="av-year">2021</span>
+              <span className="av-year">2019</span>
               <span className="av-sub">Established in Sydney</span>
             </div>
           </div>
@@ -408,7 +429,7 @@ function About({ setPage }) {
         <div>
           <div className="lbl">Our Story</div>
           <div className="h1" style={{fontSize:'clamp(24px,3vw,36px)'}}>We Started Because the Industry Needed Better</div>
-          <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8,marginBottom:14}}>Core Workforce was established in 2021 and is owned and run by James Burgess. Since then we have staffed and placed more than 2,000 employees across Sydney and Melbourne.</p>
+          <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8,marginBottom:14}}>Vertex Workforce was established in 2019 and is owned and run by Noah Clark. Since then we have staffed and placed more than 2,000 employees across Sydney, Melbourne and Queensland.</p>
           <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8,marginBottom:14}}>We're now launching our website so employers can request staff, and workers can register interest and complete a National Police Check online, all in one place.</p>
           <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8,marginBottom:24}}>Our focus is simple: send people who are ready to work, handle the paperwork properly, and be easy to reach.</p>
           <div className="vals">
@@ -433,11 +454,11 @@ function About({ setPage }) {
       <div className="inner">
         <div className="lbl">Our Journey</div>
         <div className="h1">From our first placement to 2,000+</div>
-        <p className="sub" style={{marginBottom:48}}>Core Workforce has grown one placement at a time. Here is where we have been and where we are heading.</p>
+        <p className="sub" style={{marginBottom:48}}>Vertex Workforce has grown one placement at a time. Here is where we have been and where we are heading.</p>
         <div className="tline">
           {[
-            {y:'2021',t:'Core Workforce is established',d:'James Burgess starts Core Workforce in Sydney, with a simple aim: get reliable people into good work.'},
-            {y:'2,000+',t:'Employees placed',d:'Across Sydney and Melbourne, we have staffed and placed more than 2,000 employees.'},
+            {y:'2019',t:'Vertex Workforce is established',d:'Noah Clark starts Vertex Workforce in Sydney, with a simple aim: get reliable people into good work.'},
+            {y:'2,000+',t:'Employees placed',d:'Across Sydney, Melbourne and Queensland, we have staffed and placed more than 2,000 employees.'},
             {y:'2026',t:'We go online',d:'This website lets employers request staff, and lets workers register and complete their police check in one place.'},
           ].map(j => (
             <div className="jr" key={j.y}><div className="jr-y">{j.y}</div><h4>{j.t}</h4><p>{j.d}</p></div>
@@ -467,11 +488,11 @@ function About({ setPage }) {
     <div className="sec" style={{background:'var(--white)'}}>
       <div className="inner">
         <div className="lbl">What To Expect</div>
-        <div className="h1" style={{marginBottom:40}}>Working with Core Workforce</div>
+        <div className="h1" style={{marginBottom:40}}>Working with Vertex Workforce</div>
         <div className="g2" style={{alignItems:'stretch',gap:28}}>
           <div className="exp">
             <h3>If you are hiring</h3>
-            {['Casual, temp and permanent warehouse and logistics workers','Police checks arranged through an ACIC accredited provider','Right-to-work verification and onboarding paperwork handled','A direct line to the owner, James Burgess'].map(x=><div key={x}><span>✓</span>{x}</div>)}
+            {['Casual, temp and permanent warehouse and logistics workers','Police checks arranged through an ACIC accredited provider','Right-to-work verification and onboarding paperwork handled','A direct line to the owner, Noah Clark'].map(x=><div key={x}><span>✓</span>{x}</div>)}
           </div>
           <div className="exp">
             <h3>If you are looking for work</h3>
@@ -487,10 +508,10 @@ function About({ setPage }) {
       <div className="inner">
         <div className="lbl">Leadership</div>
         <div className="h1">Meet the owner</div>
-        <p className="sub" style={{marginBottom:44}}>James Burgess runs Core Workforce day to day. He is the first person you will speak to.</p>
+        <p className="sub" style={{marginBottom:44}}>Noah Clark runs Vertex Workforce day to day. He is the first person you will speak to.</p>
         <div style={{maxWidth:820,margin:'0 auto'}}>
           {[
-            {init:'JB',name:'James Burgess',role:'Owner',bg:'var(--ink)',tc:'#F6C515',bio:'James owns Core Workforce and runs it day to day. Since 2021 he has staffed and placed more than 2,000 employees across Sydney and Melbourne. Call or email him directly.'},
+            {init:'NC',name:'Noah Clark',role:'Owner',bg:'var(--ink)',tc:'#C6F135',bio:'Noah owns Vertex Workforce and runs it day to day. Since 2019 he has staffed and placed more than 2,000 employees across Sydney, Melbourne and Queensland. Call or email him directly.'},
           ].map(t => (
             <div className="team-card" key={t.name} style={{display:'grid',gridTemplateColumns:'220px 1fr'}}>
               <div className="team-av" style={{background:t.bg,color:t.tc,height:'100%',minHeight:180,fontSize:44}}>{t.init}</div>
@@ -506,14 +527,14 @@ function About({ setPage }) {
     <div className="sec" style={{background:'var(--white)',textAlign:'center'}}>
       <div className="inner">
         <div className="lbl">Where We Operate</div>
-        <div className="h1">Sydney and Melbourne</div>
-        <p className="sub" style={{margin:'0 auto 36px'}}>Based in St Marys, Sydney, with placements across Sydney and Melbourne.</p>
+        <div className="h1">Sydney, Melbourne and Queensland</div>
+        <p className="sub" style={{margin:'0 auto 36px'}}>Based in Penrith, Sydney, with placements across Sydney, Melbourne and Queensland.</p>
         <div style={{display:'flex',flexWrap:'wrap',gap:10,justifyContent:'center',marginBottom:36}}>
-          {['Sydney (HQ)','Melbourne'].map(c => (
+          {['Sydney (HQ)','Melbourne','Queensland'].map(c => (
             <div key={c} style={{background:c.includes('HQ')?'var(--ink)':'var(--off-white)',color:c.includes('HQ')?'var(--signal-light)':'var(--text)',border:'1px solid var(--gray-light)',borderRadius:8,padding:'9px 18px',fontSize:14,fontWeight:600}}>{c}</div>
           ))}
         </div>
-        <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8,marginBottom:28}}>Office: 3A/40 Phillip St, St Marys NSW 2760<br/>Open Monday to Friday, 9am to 5pm</p>
+        <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8,marginBottom:28}}>Office: 16-24 Borec Road, Penrith NSW 2750<br/>Open Monday to Friday, 9am to 5pm</p>
         <button className="btn-n" onClick={() => setPage('contact')}>Get in Touch →</button>
       </div>
     </div>
@@ -523,11 +544,11 @@ function About({ setPage }) {
 /* ── SERVICES ── */
 function Services({ setPage }) {
   const services = [
-    {icon:<Ico n="people"/>,title:'Labour Hire',tag:'Most Popular',desc:"Flexible, on-demand warehouse workers for casual, temp-to-perm, and permanent roles. All workers are pre-screened, background-checked, and WHS inducted before placement.",points:['Pick & pack operators','Forklift operators (LF, LO, LC licenced)','Reach truck drivers','RF scanning & order selection','Dispatchers & storepersons','Inventory & cycle count staff']},
-    {icon:<Ico n="shield"/>,title:'Workforce Compliance',tag:'End-to-End',desc:"Let us handle the paperwork. We manage all onboarding compliance so you can focus on running your warehouse, not chasing documentation.",points:['Right-to-work verification (visa checks)','Fair Work Act compliance','WHS site inductions','TFN and super fund documentation','Ongoing licence verification (forklift, etc.)','Incident reporting support']},
+    {title:'Labour Hire',tag:'Most Popular',desc:"Flexible, on-demand warehouse workers for casual, temp-to-perm, and permanent roles. All workers are pre-screened, background-checked, and WHS inducted before placement.",points:['Pick & pack operators','Forklift operators (LF, LO, LC licenced)','Reach truck drivers','RF scanning & order selection','Dispatchers & storepersons','Inventory & cycle count staff']},
+    {title:'Workforce Compliance',tag:'End-to-End',desc:"Let us handle the paperwork. We manage all onboarding compliance so you can focus on running your warehouse, not chasing documentation.",points:['Right-to-work verification (visa checks)','Fair Work Act compliance','WHS site inductions','TFN and super fund documentation','Ongoing licence verification (forklift, etc.)','Incident reporting support']},
   ];
   return (<>
-    <div className="sec" style={{background:'var(--ink)',paddingBottom:64}}>
+    <div className="sec pghead">
       <div className="inner">
         <div className="lbl lbl-lt">What We Offer</div>
         <div className="h1 h1-lt">Staffing Services for Every Warehouse Need</div>
@@ -537,36 +558,15 @@ function Services({ setPage }) {
     <div className="sec" style={{background:'var(--white)'}}>
       <div className="inner">
         {services.map((s,i) => (
-          <div key={s.title} style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:56,alignItems:'center',marginBottom:i<2?72:0}}>
-            {i%2===0 ? <>
-              <div>
-                <div style={{display:'flex',alignItems:'center',gap:10,marginBottom:14}}>
-                  <div className="card-icon" style={{margin:0}}>{s.icon}</div>
-                  <span style={{background:'var(--signal-pale)',color:'var(--signal)',border:'1.5px solid var(--signal)',padding:'4px 12px',borderRadius:0,fontSize:12,fontWeight:700}}>{s.tag}</span>
-                </div>
-                <h3 style={{fontFamily:"var(--head)",fontSize:28,color:'var(--ink)',marginBottom:12}}>{s.title}</h3>
-                <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8,marginBottom:22}}>{s.desc}</p>
-                <button className="btn-n" onClick={() => setPage('contact')}>Get a Quote →</button>
-              </div>
-              <div style={{background:'var(--off-white)',border:'1px solid var(--gray-light)',borderRadius:6,padding:28}}>
-                <h4 style={{fontSize:13,fontWeight:700,color:'var(--ink)',marginBottom:14,letterSpacing:'0.05em'}}>Includes</h4>
-                {s.points.map(p=><div key={p} style={{display:'flex',gap:9,marginBottom:10,fontSize:14,color:'var(--gray-dark)'}}><span style={{color:'var(--success)',fontWeight:700}}>✓</span>{p}</div>)}
-              </div>
-            </> : <>
-              <div style={{background:'var(--off-white)',border:'1px solid var(--gray-light)',borderRadius:6,padding:28}}>
-                <h4 style={{fontSize:13,fontWeight:700,color:'var(--ink)',marginBottom:14,letterSpacing:'0.05em'}}>Includes</h4>
-                {s.points.map(p=><div key={p} style={{display:'flex',gap:9,marginBottom:10,fontSize:14,color:'var(--gray-dark)'}}><span style={{color:'var(--success)',fontWeight:700}}>✓</span>{p}</div>)}
-              </div>
-              <div>
-                <div style={{display:'flex',alignItems:'center',gap:10,marginBottom:14}}>
-                  <div className="card-icon" style={{margin:0}}>{s.icon}</div>
-                  <span style={{background:'var(--signal-pale)',color:'var(--signal)',border:'1.5px solid var(--signal)',padding:'4px 12px',borderRadius:0,fontSize:12,fontWeight:700}}>{s.tag}</span>
-                </div>
-                <h3 style={{fontFamily:"var(--head)",fontSize:28,color:'var(--ink)',marginBottom:12}}>{s.title}</h3>
-                <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8,marginBottom:22}}>{s.desc}</p>
-                <button className="btn-n" onClick={() => setPage('contact')}>Get a Quote →</button>
-              </div>
-            </>}
+          <div className="svc" key={s.title}>
+            <div className="svc-n">0{i+1}</div>
+            <div>
+              <span className="tagp">{s.tag}</span>
+              <h3>{s.title}</h3>
+              <p>{s.desc}</p>
+              <button className="btn-n" onClick={() => setPage('contact')}>Get a Quote →</button>
+            </div>
+            <ul className="svc-pts">{s.points.map(p => <li key={p}>{p}</li>)}</ul>
           </div>
         ))}
       </div>
@@ -639,7 +639,7 @@ function Jobs({ setPage }) {
       setDone(true);
     } catch(err) {
       console.error(err);
-      setSubmitErr('Something went wrong. Please try again or call us on 0420 128 135.');
+      setSubmitErr('Something went wrong. Please try again or call us on 0432 012 042.');
     } finally {
       setSubmitting(false);
     }
@@ -649,8 +649,8 @@ function Jobs({ setPage }) {
     <div className="success-sc" style={{paddingTop:80}}>
       <div className="s-icon">✓</div>
       <h2>Application Received!</h2>
-      <p>Thanks for your interest in working with Core Workforce. We'll be in touch as soon as a suitable role becomes available.</p>
-      <p style={{marginTop:8}}>In the meantime, if you have any questions call us on <strong>0420 128 135</strong>.</p>
+      <p>Thanks for your interest in working with Vertex Workforce. We'll be in touch as soon as a suitable role becomes available.</p>
+      <p style={{marginTop:8}}>In the meantime, if you have any questions call us on <strong>0432 012 042</strong>.</p>
       <div style={{display:'flex',gap:12,justifyContent:'center',flexWrap:'wrap',marginTop:28}}>
         <button className="btn-n" onClick={()=>{setDone(false);setForm({firstName:'',middleName:'',lastName:'',dob:'',gender:'',email:'',phone:'',address:'',suburb:'',state:'',postcode:'',preferredCity:'',workType:''});}}>Submit Another</button>
         <button className="btn-bk" onClick={()=>setPage('home')}>Return Home</button>
@@ -659,11 +659,11 @@ function Jobs({ setPage }) {
   );
 
   return (<>
-    <div className="sec" style={{background:'var(--ink)',paddingBottom:64}}>
+    <div className="sec pghead">
       <div className="inner">
         <div className="lbl lbl-lt">Work With Us</div>
         <div className="h1 h1-lt">Register Your Interest</div>
-        <p className="sub sub-lt">We place workers in warehouses across Sydney and Melbourne. Fill in your details below and we'll be in touch when a role that suits you becomes available.</p>
+        <p className="sub sub-lt">We place workers in warehouses across Sydney, Melbourne and Queensland. Fill in your details below and we'll be in touch when a role that suits you becomes available.</p>
       </div>
     </div>
 
@@ -742,7 +742,7 @@ function Police({ setPage, policeTab, setPoliceTab }) {
         <div>
           <div className="lbl lbl-lt">Accredited Partner Checks</div>
           <h2>National Police Check Portal</h2>
-          <p>Apply online for your National Police Check, processed through our ACIC accredited provider. Required for all Core Workforce placements. Fast, secure, and compliant with Australian privacy law.</p>
+          <p>Apply online for your National Police Check, processed through our ACIC accredited provider. Required for all Vertex Workforce placements. Fast, secure, and compliant with Australian privacy law.</p>
           <div className="pc-pills">
             {['Results in 1–2 days','Privacy Act Compliant','100% Online','Via ACIC accredited provider'].map(p=><span className="pc-pill" key={p}>{p}</span>)}
           </div>
@@ -985,7 +985,7 @@ function AppForm({ setPage }) {
       setDone(true);
     } catch(err) {
       console.error(err);
-      setSubmitErr('Something went wrong submitting your application. Please try again or contact us on 0420 128 135.');
+      setSubmitErr('Something went wrong submitting your application. Please try again or contact us on 0432 012 042.');
     } finally {
       setSubmitting(false);
     }
@@ -998,7 +998,7 @@ function AppForm({ setPage }) {
       <div className="s-icon">✓</div>
       <h2>Application Submitted!</h2>
       <p>Your police check application has been received and is now being processed.</p>
-      <p style={{marginTop:4}}>Once complete, contact us to confirm at <strong>James@coreworkforce.net.au</strong>.</p>
+      <p style={{marginTop:4}}>Once complete, contact us to confirm at <strong>noah@vertexworkforce.net.au</strong>.</p>
       <div className="ref-b"><span>Your Reference Number</span><strong>{submittedRef}</strong></div>
       <p style={{fontSize:13,color:'var(--gray-mid)',marginBottom:24}}>Save this number to track your application. Results within 1–2 business days.</p>
       <div style={{display:'flex',gap:12,justifyContent:'center',flexWrap:'wrap'}}>
@@ -1097,8 +1097,8 @@ function AppForm({ setPage }) {
           </div>
           <div className="consent-b">
             <h4>Consent &amp; Declaration</h4>
-            <p>By submitting, you consent to Core Workforce arranging a National Police Check through our ACIC accredited provider, in accordance with ACIC requirements and the Privacy Act 1988 (Cth).</p>
-            {[['c1','I confirm all information provided is true and correct to the best of my knowledge.'],['c2','I consent to Core Workforce collecting, using, and disclosing my personal information for the purpose of conducting a National Police Check as outlined in the Privacy Policy.'],['c3','I understand results may be shared with my prospective employer as authorised under the Privacy Act 1988.']].map(([k,t])=>(
+            <p>By submitting, you consent to Vertex Workforce arranging a National Police Check through our ACIC accredited provider, in accordance with ACIC requirements and the Privacy Act 1988 (Cth).</p>
+            {[['c1','I confirm all information provided is true and correct to the best of my knowledge.'],['c2','I consent to Vertex Workforce collecting, using, and disclosing my personal information for the purpose of conducting a National Police Check as outlined in the Privacy Policy.'],['c3','I understand results may be shared with my prospective employer as authorised under the Privacy Act 1988.']].map(([k,t])=>(
               <div className="chk-row" key={k}><input type="checkbox" id={k} checked={form[k]} onChange={e=>upd(k,e.target.checked)}/><label htmlFor={k}>{t}</label></div>
             ))}
             {errs.consent&&<span className="ferr" style={{display:'block',marginTop:8}}>{errs.consent}</span>}
@@ -1155,7 +1155,7 @@ function Tracker() {
       <h3 style={{fontSize:20,fontWeight:700,color:'var(--ink)',marginBottom:8}}>Track Your Application</h3>
       <p style={{color:'var(--gray-dark)',fontSize:14,marginBottom:22}}>Enter your reference number to check your live application status.</p>
       <div className="status-search">
-        <div className="fgrp" style={{flex:1}}><label>Reference Number</label><input value={q} onChange={e=>setQ(e.target.value)} placeholder="e.g. CWF-2026-K7PMQ2XA" onKeyDown={e=>e.key==='Enter'&&search()}/></div>
+        <div className="fgrp" style={{flex:1}}><label>Reference Number</label><input value={q} onChange={e=>setQ(e.target.value)} placeholder="e.g. VWF-2026-K7PMQ2XA" onKeyDown={e=>e.key==='Enter'&&search()}/></div>
         <button className="btn-n" onClick={search} disabled={loading}>{loading?'Searching…':'Search'}</button>
       </div>
       {nf&&<div style={{background:'var(--error-bg)',border:'1px solid #F5C6CB',borderRadius:'var(--radius)',padding:18,marginTop:18,color:'var(--error)',fontSize:14}}>No application found with that reference number. Please check and try again.</div>}
@@ -1174,7 +1174,7 @@ function Tracker() {
               <div className="tl-txt"><h4 style={{color:t.s==='pend'?'var(--gray-mid)':'var(--ink)'}}>{t.l}</h4><p>{t.d}</p></div>
             </div>
           ))}
-          {res.status==='complete'&&<div style={{background:'var(--success-bg)',border:'1px solid #B2DFCC',borderRadius:'var(--radius)',padding:14,marginTop:10}}><strong style={{color:'var(--success)',fontSize:13}}>✓ Your National Police Certificate has been issued. Contact James on 0420 128 135 to receive your copy.</strong></div>}
+          {res.status==='complete'&&<div style={{background:'var(--success-bg)',border:'1px solid #B2DFCC',borderRadius:'var(--radius)',padding:14,marginTop:10}}><strong style={{color:'var(--success)',fontSize:13}}>✓ Your National Police Certificate has been issued. Contact Noah on 0432 012 042 to receive your copy.</strong></div>}
         </div>
       )}
     </div>
@@ -1278,10 +1278,10 @@ function AdminDash() {
   if(!token) return (
     <div style={{maxWidth:360}}>
       <h3 style={{fontSize:19,fontWeight:700,color:'var(--ink)',marginBottom:6}}>Admin Login</h3>
-      <p style={{fontSize:14,color:'var(--gray-dark)',marginBottom:22}}>Staff access only. Sign in with your Core Workforce staff account.</p>
+      <p style={{fontSize:14,color:'var(--gray-dark)',marginBottom:22}}>Staff access only. Sign in with your Vertex Workforce staff account.</p>
       <div className="fgrp" style={{marginBottom:14}}>
         <label>Email</label>
-        <input type="email" value={email} onChange={e=>{setEmail(e.target.value);setAuthErr('');}} placeholder="you@coreworkforce.net.au" autoComplete="username"/>
+        <input type="email" value={email} onChange={e=>{setEmail(e.target.value);setAuthErr('');}} placeholder="you@vertexworkforce.net.au" autoComplete="username"/>
       </div>
       <div className="fgrp" style={{marginBottom:14}}>
         <label>Password</label>
@@ -1341,7 +1341,7 @@ function AdminDash() {
               <div style={{display:'flex',gap:10,flexWrap:'wrap'}}>
                 {['pending','processing','complete'].map(s=>(
                   <button key={s} onClick={()=>updateStatus(selected.id,s)} disabled={updating||selected.status===s}
-                    style={{padding:'9px 18px',borderRadius:8,border:'none',fontFamily:"'Public Sans',sans-serif",fontSize:14,fontWeight:700,cursor:'pointer',
+                    style={{padding:'9px 18px',borderRadius:8,border:'none',fontFamily:"'Manrope',sans-serif",fontSize:14,fontWeight:700,cursor:'pointer',
                       background:selected.status===s?'var(--ink)':'var(--off-white)',
                       color:selected.status===s?'var(--white)':'var(--gray-dark)',
                       opacity:updating?0.6:1}}>
@@ -1416,7 +1416,7 @@ function Contact() {
     </div>
   );
   return (<>
-    <div className="sec" style={{background:'var(--ink)',paddingBottom:64}}>
+    <div className="sec pghead">
       <div className="inner">
         <div className="lbl lbl-lt">Get in Touch</div>
         <div className="h1 h1-lt">Let's Talk Staffing</div>
@@ -1428,15 +1428,15 @@ function Contact() {
         <div className="contact-grid">
           <div style={{display:'flex',flexDirection:'column',gap:26}}>
             {[
-              {icon:<Ico n="pin"/>,t:'Office',d:'3A/40 Phillip St\nSt Marys NSW 2760'},
-              {icon:<Ico n="phone"/>,t:'Phone',d:'0420 128 135\nMon–Fri, 9am–5pm'},
-              {icon:<Ico n="mail"/>,t:'Email',d:'James@coreworkforce.net.au'},
+              {icon:<Ico n="pin"/>,t:'Office',d:'16-24 Borec Road\nPenrith NSW 2750'},
+              {icon:<Ico n="phone"/>,t:'Phone',d:'0432 012 042\nMon–Fri, 9am–5pm'},
+              {icon:<Ico n="mail"/>,t:'Email',d:'noah@vertexworkforce.net.au'},
             ].map(c=>(
               <div className="ci" key={c.t}><div className="ci-icon">{c.icon}</div><div><strong>{c.t}</strong><p style={{whiteSpace:'pre-line'}}>{c.d}</p></div></div>
             ))}
             <div style={{background:'var(--signal-pale)',border:'1px solid var(--signal)',borderRadius:'var(--radius)',padding:20}}>
               <strong style={{color:'var(--ink)',display:'block',marginBottom:7,fontSize:14}}>Employers — Request Workers</strong>
-              <p style={{fontSize:13,color:'var(--gray-dark)',lineHeight:1.7}}>Need warehouse staff? Call us directly on 0420 128 135 or email James@coreworkforce.net.au for a quick response.</p>
+              <p style={{fontSize:13,color:'var(--gray-dark)',lineHeight:1.7}}>Need warehouse staff? Call us directly on 0432 012 042 or email noah@vertexworkforce.net.au for a quick response.</p>
             </div>
           </div>
           <div className="cf">
@@ -1460,7 +1460,7 @@ function Contact() {
 /* ── LEGAL PAGE LAYOUT ── */
 function LegalPage({ label, title, intro, sections, setPage }) {
   return (<>
-    <div className="sec" style={{background:'var(--ink)',paddingBottom:56}}>
+    <div className="sec pghead">
       <div className="inner">
         <div className="lbl lbl-lt">{label}</div>
         <div className="h1 h1-lt">{title}</div>
@@ -1487,8 +1487,8 @@ function LegalPage({ label, title, intro, sections, setPage }) {
           </div>
         ))}
         <div style={{borderTop:'2px solid var(--ink)',paddingTop:24,marginTop:8}}>
-          <p style={{fontSize:14,color:'var(--gray-dark)',lineHeight:1.7,marginBottom:6}}>Questions about this policy? Contact us at <strong style={{color:'var(--ink)'}}>James@coreworkforce.net.au</strong> or call <strong style={{color:'var(--ink)'}}>0420 128 135</strong>.</p>
-          <p style={{fontSize:13,color:'var(--gray-mid)'}}>Core Workforce · ABN 86 648 812 668 · 3A/40 Phillip St, St Marys NSW 2760 · Last updated {new Date().toLocaleDateString('en-AU',{month:'long',year:'numeric'})}.</p>
+          <p style={{fontSize:14,color:'var(--gray-dark)',lineHeight:1.7,marginBottom:6}}>Questions about this policy? Contact us at <strong style={{color:'var(--ink)'}}>noah@vertexworkforce.net.au</strong> or call <strong style={{color:'var(--ink)'}}>0432 012 042</strong>.</p>
+          <p style={{fontSize:13,color:'var(--gray-mid)'}}>Vertex Workforce · ABN 74 694 508 711 · 16-24 Borec Road, Penrith NSW 2750 · Last updated {new Date().toLocaleDateString('en-AU',{month:'long',year:'numeric'})}.</p>
           <button className="btn-bk" style={{marginTop:20}} onClick={()=>setPage('home')}>Return Home</button>
         </div>
       </div>
@@ -1500,9 +1500,9 @@ function Privacy({ setPage }) {
   return <LegalPage setPage={setPage}
     label="Legal"
     title="Privacy Policy"
-    intro="Core Workforce is committed to protecting your personal information and complying fully with Australian privacy law."
+    intro="Vertex Workforce is committed to protecting your personal information and complying fully with Australian privacy law."
     sections={[
-      {h:'Our commitment', p:['Core Workforce ("we", "us", "our") is committed to protecting the privacy of every applicant, worker, and client we deal with. We comply with the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs), as well as all other applicable Australian privacy and data-protection laws.','This policy explains what personal information we collect, why we collect it, how we use and protect it, and the rights you have in relation to it.']},
+      {h:'Our commitment', p:['Vertex Workforce ("we", "us", "our") is committed to protecting the privacy of every applicant, worker, and client we deal with. We comply with the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs), as well as all other applicable Australian privacy and data-protection laws.','This policy explains what personal information we collect, why we collect it, how we use and protect it, and the rights you have in relation to it.']},
       {h:'Information we collect', p:['We only collect personal information that is reasonably necessary for our functions as a staffing and recruitment provider. Depending on your dealings with us, this may include:'], list:['Contact details such as your name, address, email, and phone number','Work history, qualifications, licences, and right-to-work information','Information required to arrange a National Police Check, where you have consented','Availability, preferences, and other details relevant to placing you in work']},
       {h:'How we use your information', p:['We use your personal information solely for legitimate business purposes connected with staffing and recruitment, including matching you to suitable roles, verifying your eligibility to work, arranging background checks you have consented to, and communicating with you about opportunities.','We do not sell your personal information, and we do not use it for unrelated purposes.']},
       {h:'Disclosure to third parties', p:['We only disclose your personal information where necessary and permitted by law — for example, to prospective host employers with your knowledge, or to an ACIC accredited provider for the purpose of conducting a National Police Check that you have authorised.','Any National Police Check is conducted only through channels authorised under Australian law. We require third parties who handle your information to protect it to the same standard we do.']},
@@ -1517,9 +1517,9 @@ function FairWork({ setPage }) {
   return <LegalPage setPage={setPage}
     label="Legal"
     title="Fair Work Policy"
-    intro="Core Workforce complies fully with the Fair Work Act and all applicable Australian workplace laws."
+    intro="Vertex Workforce complies fully with the Fair Work Act and all applicable Australian workplace laws."
     sections={[
-      {h:'Our commitment', p:['Core Workforce is committed to fair, lawful, and ethical employment practices. We comply with the Fair Work Act 2009 (Cth), the National Employment Standards (NES), all relevant Modern Awards, and every other applicable Australian workplace and industrial relations law.','This applies to every worker we place and every client we work with, without exception.']},
+      {h:'Our commitment', p:['Vertex Workforce is committed to fair, lawful, and ethical employment practices. We comply with the Fair Work Act 2009 (Cth), the National Employment Standards (NES), all relevant Modern Awards, and every other applicable Australian workplace and industrial relations law.','This applies to every worker we place and every client we work with, without exception.']},
       {h:'Pay and conditions', p:['Every worker we engage is paid at or above the applicable minimum rate set by the relevant Modern Award or the national minimum wage, whichever applies. We ensure entitlements such as penalty rates, overtime, superannuation, and leave are provided in accordance with the law.']},
       {h:'National Employment Standards', p:['We uphold the National Employment Standards for all eligible employees, including maximum weekly hours, leave entitlements, public holiday provisions, and the right to fair notice and consultation.']},
       {h:'A safe and fair workplace', p:['We are committed to providing work environments free from discrimination, harassment, bullying, and unlawful treatment. We comply with all applicable Work Health and Safety (WHS) laws and expect the same of the host employers we place workers with.'], list:['Fair treatment regardless of background, gender, age, or other protected attribute','A workplace free from harassment, bullying, and discrimination','Proper WHS induction and safe working conditions on every placement','Clear, honest communication about roles, pay, and expectations']},
@@ -1532,21 +1532,19 @@ function FairWork({ setPage }) {
 function Footer({ setPage }) {
   return (
     <footer>
+      <div className="ft-word" aria-hidden="true">VERTEX</div>
       <div className="ft-inner">
         <div className="ft-grid">
           <div className="ft-brand">
-            <div className="logo" style={{marginBottom:10}}>
-              <Mark/>
-              <div className="logo-text"><strong>Core Workforce</strong></div>
-            </div>
-            <p>Warehouse and logistics staffing across Sydney and Melbourne. Established 2021 and owned by James Burgess.</p>
+            <div className="logo"><Mark/><div className="logo-text"><strong>VERTEX</strong><span>Workforce</span></div></div>
+            <p>Warehouse and logistics staffing across Sydney, Melbourne and Queensland. Established 2019 and owned by Noah Clark.</p>
           </div>
           <div className="ft-col"><h4>Company</h4><a onClick={()=>setPage('about')}>About Us</a><a onClick={()=>setPage('services')}>Our Services</a><a onClick={()=>setPage('jobs')}>Work With Us</a><a onClick={()=>setPage('contact')}>Contact</a></div>
           <div className="ft-col"><h4>Legal</h4><a onClick={()=>setPage('privacy')}>Privacy Policy</a><a onClick={()=>setPage('fairwork')}>Fair Work Policy</a></div>
-          <div className="ft-col"><h4>Contact</h4><a href="mailto:James@coreworkforce.net.au">James@coreworkforce.net.au</a><a href="tel:0420128135">0420 128 135</a><a>Mon–Fri, 9am–5pm</a><a>3A/40 Phillip St, St Marys NSW 2760</a><a href="https://abr.business.gov.au/ABN/View?id=86648812668" target="_blank" rel="noopener noreferrer">ABN 86 648 812 668</a></div>
+          <div className="ft-col"><h4>Contact</h4><a href="mailto:noah@vertexworkforce.net.au">noah@vertexworkforce.net.au</a><a href="tel:0432012042">0432 012 042</a><a>Mon–Fri, 9am–5pm</a><a>16-24 Borec Road, Penrith NSW 2750</a><a href="https://abr.business.gov.au/ABN/View?id=74694508711" target="_blank" rel="noopener noreferrer">ABN 74 694 508 711</a></div>
         </div>
         <div className="ft-bottom">
-          <p>© 2026 Core Workforce. ABN 86 648 812 668. Established 2021.</p>
+          <p>© 2026 Vertex Workforce. ABN 74 694 508 711. Established 2019.</p>
           <div className="ft-badges">
             <span className="ft-badge">Privacy Act Compliant</span>
             <span className="ft-badge">Fair Work Compliant</span>
@@ -1623,7 +1621,7 @@ function Interview({ setPage }) {
   const progress = ((current) / QUESTIONS.length) * 100;
 
   return (<>
-    <div style={{background:'var(--ink)', padding:'72px 48px 56px'}}>
+    <div className="pghead">
       <div style={{maxWidth:740, margin:'0 auto'}}>
         <div className="lbl lbl-lt">Pre-Employment</div>
         <div className="h1 h1-lt">Interview Questions</div>
@@ -1653,7 +1651,7 @@ function Interview({ setPage }) {
         {/* Question Card */}
         <div style={{background:'var(--white)',border:'1px solid var(--gray-light)',borderRadius:8,overflow:'hidden',boxShadow:'var(--shadow-lg)'}}>
           <div style={{background:'var(--ink)',padding:'28px 36px',display:'flex',alignItems:'flex-start',gap:20}}>
-            <div style={{width:48,height:48,borderRadius:0,background:'rgba(246,197,21,0.15)',border:'1px solid rgba(246,197,21,0.5)',display:'flex',alignItems:'center',justifyContent:'center',flexShrink:0}}>
+            <div style={{width:48,height:48,borderRadius:0,background:'rgba(198,241,53,0.15)',border:'1px solid rgba(198,241,53,0.5)',display:'flex',alignItems:'center',justifyContent:'center',flexShrink:0}}>
               <span style={{fontFamily:"var(--head)",fontSize:18,fontWeight:700,color:'var(--hv)'}}>{QUESTIONS[current].num}</span>
             </div>
             <div>
@@ -1778,7 +1776,7 @@ function ApplyNow({ setPage }) {
       setDone(true);
     } catch(err) {
       console.error(err);
-      setSubmitErr('Something went wrong. Please try again or call us on 0420 128 135.');
+      setSubmitErr('Something went wrong. Please try again or call us on 0432 012 042.');
     } finally {
       setSubmitting(false);
     }
@@ -1789,7 +1787,7 @@ function ApplyNow({ setPage }) {
       <div className="s-icon">✓</div>
       <h2>Application Received!</h2>
       <p>Thanks for applying! Our team will review your details and be in touch as soon as a suitable role becomes available.</p>
-      <p style={{marginTop:8}}>Questions? Call us on <strong>0420 128 135</strong>.</p>
+      <p style={{marginTop:8}}>Questions? Call us on <strong>0432 012 042</strong>.</p>
       <div style={{display:'flex',gap:12,justifyContent:'center',flexWrap:'wrap',marginTop:28}}>
         <button className="btn-n" onClick={()=>{setDone(false);setForm({firstName:'',middleName:'',lastName:'',dob:'',gender:'',email:'',phone:'',address:'',suburb:'',state:'',postcode:'',preferredCity:'',workType:''});}}>Submit Another</button>
         <button className="btn-bk" onClick={()=>setPage('home')}>Return Home</button>
@@ -1798,11 +1796,11 @@ function ApplyNow({ setPage }) {
   );
 
   return (<>
-    <div className="sec" style={{background:'var(--ink)',paddingBottom:64}}>
+    <div className="sec pghead">
       <div className="inner">
         <div className="lbl lbl-lt">Now Hiring</div>
         <div className="h1 h1-lt">Apply for a Position</div>
-        <p className="sub sub-lt">Fill in your details below and we'll match you with available warehouse and logistics roles across Sydney and Melbourne.</p>
+        <p className="sub sub-lt">Fill in your details below and we'll match you with available warehouse and logistics roles across Sydney, Melbourne and Queensland.</p>
       </div>
     </div>
 
