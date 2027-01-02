@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AO Fulfillment | 3PL Order Fulfilment, Direct Mail &amp; Printing</title>
-<meta name="description" content="AO Fulfillment is an Australian-owned 3PL and direct mail house. Order fulfilment, pick and pack, warehousing, Australia Post bulk mail and in-house printing across QLD, VIC and NSW.">
+  <title>A&amp;O Fulfillment | 3PL Order Fulfilment, Direct Mail &amp; Printing</title>
+<meta name="description" content="A&amp;O Fulfillment is an Australian-owned 3PL and direct mail house. Order fulfilment, pick and pack, warehousing, Australia Post bulk mail and in-house printing across QLD, VIC and NSW.">
 <meta name="theme-color" content="#0F7A6B">
 <link rel="canonical" href="https://aofulfillment.com.au/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='13' fill='%230F7A6B'/%3E%3Cpath d='M13 16.5l9-4 9 4v11l-9 4-9-4z' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M13 16.5l9 4 9-4M22 20.5V31' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linejoin='round'/%3E%3Ccircle cx='31.5' cy='14' r='4' fill='%23E8663D'/%3E%3C/svg%3E">
@@ -363,7 +363,7 @@ nav{padding:10px 20px;height:auto;flex-wrap:wrap;gap:6px}
 footer{padding:48px 24px 24px}
 }
 
-/* AO FULFILLMENT — MODERN RESKIN (soft, rounded, sentence-case) */
+/* A&amp;O FULFILLMENT — MODERN RESKIN (soft, rounded, sentence-case) */
 body{background:var(--off-white)}
 nav{background:rgba(245,241,232,.9);backdrop-filter:blur(10px)}
 .vh{background-image:none;background:radial-gradient(1100px 480px at 86% -12%,rgba(15,122,107,.12),transparent 60%),radial-gradient(800px 420px at 0% 110%,rgba(232,102,61,.08),transparent 55%),var(--off-white)}
@@ -437,7 +437,7 @@ const { useState } = React;
  * of entropy) instead of a small sequential/random number.
  */
 const Mark = () => (
-  <svg className="logo-mark" viewBox="0 0 44 44" role="img" aria-label="AO Fulfillment"><rect width="44" height="44" rx="13" fill="#0F7A6B"/><path d="M13 16.5l9-4 9 4v11l-9 4-9-4z" fill="none" stroke="#FFFFFF" strokeWidth="2.4" strokeLinejoin="round"/><path d="M13 16.5l9 4 9-4M22 20.5V31" fill="none" stroke="#FFFFFF" strokeWidth="2.4" strokeLinejoin="round"/><circle cx="31.5" cy="14" r="4" fill="#E8663D"/></svg>
+  <svg className="logo-mark" viewBox="0 0 44 44" role="img" aria-label="A&amp;O Fulfillment"><rect width="44" height="44" rx="13" fill="#0F7A6B"/><path d="M13 16.5l9-4 9 4v11l-9 4-9-4z" fill="none" stroke="#FFFFFF" strokeWidth="2.4" strokeLinejoin="round"/><path d="M13 16.5l9 4 9-4M22 20.5V31" fill="none" stroke="#FFFFFF" strokeWidth="2.4" strokeLinejoin="round"/><circle cx="31.5" cy="14" r="4" fill="#E8663D"/></svg>
 );
 const ICO = {
   people:<><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.4"/><path d="M17 14.5c2.4 0 4 1.8 4 4.5"/></>,
@@ -465,7 +465,7 @@ function Nav({ page, setPage }) {
       <nav>
         <div className="logo" onClick={() => setPage('home')}>
           <Mark/>
-          <div className="logo-text"><strong>AO</strong><span>Fulfillment</span></div>
+          <div className="logo-text"><strong>A&amp;O</strong><span>Fulfillment</span></div>
         </div>
         <div className="nav-links">
           {links.map(([id,lbl]) => <button key={id} className={`nb${page===id?' active':''}`} onClick={() => setPage(id)}>{lbl}</button>)}
@@ -484,7 +484,7 @@ function Home({ setPage }) {
       <div>
         <div className="vh-tag">Australian-owned · 3PL &amp; direct mail house</div>
         <h1>We store, pick, pack and <em>ship</em> your orders</h1>
-        <p>AO Fulfillment is an Australian-owned order fulfilment and direct mail house. From warehousing and pick and pack to bulk mail and in-house printing, we get your products and your campaigns out the door — on time, every time.</p>
+        <p>A&amp;O Fulfillment is an Australian-owned order fulfilment and direct mail house. From warehousing and pick and pack to bulk mail and in-house printing, we get your products and your campaigns out the door — on time, every time.</p>
         <div className="hero-btns">
           <button className="btn-p" onClick={() => setPage('contact')}>Request a Free Quote →</button>
           <button className="btn-bk" onClick={() => setPage('services')}>Our Services</button>
@@ -492,7 +492,7 @@ function Home({ setPage }) {
         <p className="vh-meta">Australian-owned and operated · ABN 87 165 345 451</p>
       </div>
       <div className="lab" aria-hidden="true">
-        <div className="lab-top"><small>From</small><b>AO Fulfillment</b><i>14/22-24 Beaumont Road, Mount Kuring-Gai NSW 2080</i></div>
+        <div className="lab-top"><small>From</small><b>A&amp;O Fulfillment</b><i>14/22-24 Beaumont Road, Mount Kuring-Gai NSW 2080</i></div>
         <div className="lab-row"><span>Service</span><b>3PL fulfilment &amp; direct mail</b></div>
         <div className="lab-row"><span>Coverage</span><b>QLD, VIC &amp; NSW</b></div>
         <div className="lab-row"><span>Channels</span><b>Shopify, Amazon, eBay</b></div>
@@ -541,7 +541,7 @@ function Home({ setPage }) {
     <section className="why">
       <div className="inner g2">
         <div>
-          <div className="lbl lbl-lt">Why Choose AO Fulfillment?</div>
+          <div className="lbl lbl-lt">Why Choose A&amp;O Fulfillment?</div>
           <div className="h1 h1-lt">Reliable service at competitive prices.</div>
           <p className="why-p">We treat every order like it's our own. Whether you're a growing online store or running a national mail campaign, you deal with us directly — a hands-on team that knows your account, keeps your stock moving and your customers happy.</p>
           <button className="btn-n" onClick={() => setPage('about')}>Our Story →</button>
@@ -586,17 +586,17 @@ function About({ setPage }) {
       <div className="inner">
         <div className="lbl lbl-lt">About Us</div>
         <div className="h1 h1-lt">Australian-owned.<br/>Fulfilment done properly.</div>
-        <p className="sub sub-lt">AO Fulfillment provides order fulfilment, warehousing, direct mail and printing to online stores, retailers and organisations across Australia.</p>
+        <p className="sub sub-lt">A&amp;O Fulfillment provides order fulfilment, warehousing, direct mail and printing to online stores, retailers and organisations across Australia.</p>
       </div>
     </div>
 
     <div className="sec" style={{background:'var(--white)'}}>
       <div className="inner story">
-        <div className="stamp"><b>AO</b><span>Fulfilment &amp; mail<br/>Australian-owned</span></div>
+        <div className="stamp"><b>A&amp;O</b><span>Fulfilment &amp; mail<br/>Australian-owned</span></div>
         <div>
           <div className="lbl">Our Story</div>
           <div className="h1" style={{fontSize:'clamp(34px,4vw,54px)'}}>A fulfilment partner you can reach</div>
-          <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8,marginBottom:14}}>AO Fulfillment is an Australian-owned business built around a simple idea: fulfilment should be reliable, transparent and easy to deal with. We've grown into a trusted 3PL and direct mail house serving hundreds of brands across the country.</p>
+          <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8,marginBottom:14}}>A&amp;O Fulfillment is an Australian-owned business built around a simple idea: fulfilment should be reliable, transparent and easy to deal with. We've grown into a trusted 3PL and direct mail house serving hundreds of brands across the country.</p>
           <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8,marginBottom:14}}>We cover order fulfilment, warehousing, pick and pack, returns, addressed and unaddressed direct mail as an Australia Post Bulk Mail Partner, and in-house printing and kitting — all under one roof.</p>
           <p style={{fontSize:15,color:'var(--gray-dark)',lineHeight:1.8}}>Trust is what our business is built on. You get a team that knows your account, keeps your stock moving and treats your customers like their own.</p>
           <div className="vals">
@@ -636,7 +636,7 @@ function About({ setPage }) {
     <div className="sec" style={{background:'var(--white)',borderBlock:'1px solid var(--line)'}}>
       <div className="inner">
         <div className="lbl">What To Expect</div>
-        <div className="h1" style={{marginBottom:40}}>Working with AO Fulfillment</div>
+        <div className="h1" style={{marginBottom:40}}>Working with A&amp;O Fulfillment</div>
         <div className="tk-grid">
           <div className="tk">
             <h3>If you sell or ship</h3>
@@ -661,7 +661,7 @@ function About({ setPage }) {
             {av:'Aus Post',name:'Bulk Mail Partner',role:'Direct Mail',bio:'Addressed and unaddressed mail campaigns handled end to end as an Australia Post Bulk Mail Partner, with in-house printing and kitting.'},
           ].map(t => (
             <div className="bdg" key={t.name}>
-              <div className="bdg-top">AO Fulfillment</div>
+              <div className="bdg-top">A&amp;O Fulfillment</div>
               <div className="bdg-av">{t.av}</div>
               <div className="bdg-info"><h4>{t.name}</h4><div className="role">{t.role}</div><p>{t.bio}</p></div>
             </div>
@@ -700,11 +700,11 @@ function Services({ setPage }) {
   ];
   return (<>
     <div className="sec pghead">
-      <div className="giant" aria-hidden="true">AO</div>
+      <div className="giant" aria-hidden="true">A&amp;O</div>
       <div className="inner">
         <div className="lbl lbl-lt">Our Services</div>
         <div className="h1 h1-lt">Fulfilment, mail<br/>and print in one place</div>
-        <p className="sub sub-lt">From order fulfilment and warehousing to bulk mail and in-house printing, AO Fulfillment gives you a smoother, hassle-free way to get your products and campaigns out the door.</p>
+        <p className="sub sub-lt">From order fulfilment and warehousing to bulk mail and in-house printing, A&amp;O Fulfillment gives you a smoother, hassle-free way to get your products and campaigns out the door.</p>
       </div>
     </div>
     <div className="sec" style={{background:'var(--kraft)'}}>
@@ -801,7 +801,7 @@ function Jobs({ setPage }) {
     <div className="success-sc" style={{paddingTop:80}}>
       <div className="s-icon">✓</div>
       <h2>Application Received!</h2>
-      <p>Thanks for your interest in working with AO Fulfillment. We'll be in touch as soon as a suitable role becomes available.</p>
+      <p>Thanks for your interest in working with A&amp;O Fulfillment. We'll be in touch as soon as a suitable role becomes available.</p>
       <p style={{marginTop:8}}>In the meantime, if you have any questions call us on <strong>0420 162 255</strong>.</p>
       <div style={{display:'flex',gap:12,justifyContent:'center',flexWrap:'wrap',marginTop:28}}>
         <button className="btn-n" onClick={()=>{setDone(false);setForm({firstName:'',middleName:'',lastName:'',dob:'',gender:'',email:'',phone:'',address:'',suburb:'',state:'',postcode:'',preferredCity:'',workType:''});}}>Submit Another</button>
@@ -815,7 +815,7 @@ function Jobs({ setPage }) {
       <div className="inner">
         <div className="lbl lbl-lt">Work With Us</div>
         <div className="h1 h1-lt">Register Your Interest</div>
-        <p className="sub sub-lt">We're always interested in hearing from people who want to work in warehouse, fulfilment and logistics roles with AO Fulfillment. Fill in your details below and we'll be in touch when a role that suits you becomes available.</p>
+        <p className="sub sub-lt">We're always interested in hearing from people who want to work in warehouse, fulfilment and logistics roles with A&amp;O Fulfillment. Fill in your details below and we'll be in touch when a role that suits you becomes available.</p>
       </div>
     </div>
 
@@ -894,7 +894,7 @@ function Police({ setPage, policeTab, setPoliceTab }) {
         <div>
           <div className="lbl lbl-lt">Accredited Partner Checks</div>
           <h2>National Police Check Portal</h2>
-          <p>Apply online for your National Police Check, processed through our ACIC accredited provider. Required for all roles with AO Fulfillment. Fast, secure, and compliant with Australian privacy law.</p>
+          <p>Apply online for your National Police Check, processed through our ACIC accredited provider. Required for all roles with A&amp;O Fulfillment. Fast, secure, and compliant with Australian privacy law.</p>
           <div className="pc-pills">
             {['Results in 1–2 days','Privacy Act Compliant','100% Online','Via ACIC accredited provider'].map(p=><span className="pc-pill" key={p}>{p}</span>)}
           </div>
@@ -1249,8 +1249,8 @@ function AppForm({ setPage }) {
           </div>
           <div className="consent-b">
             <h4>Consent &amp; Declaration</h4>
-            <p>By submitting, you consent to AO Fulfillment arranging a National Police Check through our ACIC accredited provider, in accordance with ACIC requirements and the Privacy Act 1988 (Cth).</p>
-            {[['c1','I confirm all information provided is true and correct to the best of my knowledge.'],['c2','I consent to AO Fulfillment collecting, using, and disclosing my personal information for the purpose of conducting a National Police Check as outlined in the Privacy Policy.'],['c3','I understand results may be shared with my prospective employer as authorised under the Privacy Act 1988.']].map(([k,t])=>(
+            <p>By submitting, you consent to A&amp;O Fulfillment arranging a National Police Check through our ACIC accredited provider, in accordance with ACIC requirements and the Privacy Act 1988 (Cth).</p>
+            {[['c1','I confirm all information provided is true and correct to the best of my knowledge.'],['c2','I consent to A&O Fulfillment collecting, using, and disclosing my personal information for the purpose of conducting a National Police Check as outlined in the Privacy Policy.'],['c3','I understand results may be shared with my prospective employer as authorised under the Privacy Act 1988.']].map(([k,t])=>(
               <div className="chk-row" key={k}><input type="checkbox" id={k} checked={form[k]} onChange={e=>upd(k,e.target.checked)}/><label htmlFor={k}>{t}</label></div>
             ))}
             {errs.consent&&<span className="ferr" style={{display:'block',marginTop:8}}>{errs.consent}</span>}
@@ -1430,7 +1430,7 @@ function AdminDash() {
   if(!token) return (
     <div style={{maxWidth:360}}>
       <h3 style={{fontSize:19,fontWeight:700,color:'var(--ink)',marginBottom:6}}>Admin Login</h3>
-      <p style={{fontSize:14,color:'var(--gray-dark)',marginBottom:22}}>Staff access only. Sign in with your AO Fulfillment staff account.</p>
+      <p style={{fontSize:14,color:'var(--gray-dark)',marginBottom:22}}>Staff access only. Sign in with your A&amp;O Fulfillment staff account.</p>
       <div className="fgrp" style={{marginBottom:14}}>
         <label>Email</label>
         <input type="email" value={email} onChange={e=>{setEmail(e.target.value);setAuthErr('');}} placeholder="you@aofulfillment.com.au" autoComplete="username"/>
@@ -1581,7 +1581,7 @@ function Contact() {
         <div className="contact-grid">
           <div style={{display:'flex',flexDirection:'column',gap:28}}>
             <div className="mf">
-              <div className="mf-h"><span>Contact manifest</span><span>AO FULFILLMENT</span></div>
+              <div className="mf-h"><span>Contact manifest</span><span>A&amp;O FULFILLMENT</span></div>
               {[
                 {icon:<Ico n="pin"/>,t:'Office',d:'14/22-24 Beaumont Road\nMount Kuring-Gai NSW 2080',sm:true},
                 {icon:<Ico n="phone"/>,t:'Phone',d:'0420 162 255'},
@@ -1644,7 +1644,7 @@ function LegalPage({ label, title, intro, sections, setPage }) {
         ))}
         <div style={{borderTop:'2px solid var(--ink)',paddingTop:24,marginTop:8}}>
           <p style={{fontSize:14,color:'var(--gray-dark)',lineHeight:1.7,marginBottom:6}}>Questions about this policy? Contact us at <strong style={{color:'var(--ink)'}}>contact@aofulfillment.com.au</strong> or call <strong style={{color:'var(--ink)'}}>0420 162 255</strong>.</p>
-          <p style={{fontSize:13,color:'var(--gray-mid)'}}>AO Fulfillment · ABN 87 165 345 451 · 14/22-24 Beaumont Road, Mount Kuring-Gai NSW 2080 · Last updated {new Date().toLocaleDateString('en-AU',{month:'long',year:'numeric'})}.</p>
+          <p style={{fontSize:13,color:'var(--gray-mid)'}}>A&amp;O Fulfillment · ABN 87 165 345 451 · 14/22-24 Beaumont Road, Mount Kuring-Gai NSW 2080 · Last updated {new Date().toLocaleDateString('en-AU',{month:'long',year:'numeric'})}.</p>
           <button className="btn-bk" style={{marginTop:20}} onClick={()=>setPage('home')}>Return Home</button>
         </div>
       </div>
@@ -1656,9 +1656,9 @@ function Privacy({ setPage }) {
   return <LegalPage setPage={setPage}
     label="Legal"
     title="Privacy Policy"
-    intro="AO Fulfillment is committed to protecting your personal information and complying fully with Australian privacy law."
+    intro="A&amp;O Fulfillment is committed to protecting your personal information and complying fully with Australian privacy law."
     sections={[
-      {h:'Our commitment', p:['AO Fulfillment ("we", "us", "our") is committed to protecting the privacy of every applicant, worker, and client we deal with. We comply with the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs), as well as all other applicable Australian privacy and data-protection laws.','This policy explains what personal information we collect, why we collect it, how we use and protect it, and the rights you have in relation to it.']},
+      {h:'Our commitment', p:['A&O Fulfillment ("we", "us", "our") is committed to protecting the privacy of every applicant, worker, and client we deal with. We comply with the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs), as well as all other applicable Australian privacy and data-protection laws.','This policy explains what personal information we collect, why we collect it, how we use and protect it, and the rights you have in relation to it.']},
       {h:'Information we collect', p:['We only collect personal information that is reasonably necessary for our functions as a fulfilment provider and employer. Depending on your dealings with us, this may include:'], list:['Contact details such as your name, address, email, and phone number','Work history, qualifications, licences, and right-to-work information','Information required to arrange a National Police Check, where you have consented','Availability, preferences, and other details relevant to your enquiry or application']},
       {h:'How we use your information', p:['We use your personal information solely for legitimate business purposes connected with our operations, including responding to enquiries, assessing applications for work, verifying your eligibility to work, arranging background checks you have consented to, and communicating with you.','We do not sell your personal information, and we do not use it for unrelated purposes.']},
       {h:'Disclosure to third parties', p:['We only disclose your personal information where necessary and permitted by law — for example, to an ACIC accredited provider for the purpose of conducting a National Police Check that you have authorised, or to others with your knowledge.','Any National Police Check is conducted only through channels authorised under Australian law. We require third parties who handle your information to protect it to the same standard we do.']},
@@ -1673,9 +1673,9 @@ function FairWork({ setPage }) {
   return <LegalPage setPage={setPage}
     label="Legal"
     title="Fair Work Policy"
-    intro="AO Fulfillment complies fully with the Fair Work Act and all applicable Australian workplace laws."
+    intro="A&amp;O Fulfillment complies fully with the Fair Work Act and all applicable Australian workplace laws."
     sections={[
-      {h:'Our commitment', p:['AO Fulfillment is committed to fair, lawful, and ethical employment practices. We comply with the Fair Work Act 2009 (Cth), the National Employment Standards (NES), all relevant Modern Awards, and every other applicable Australian workplace and industrial relations law.','This applies to every worker we engage, without exception.']},
+      {h:'Our commitment', p:['A&O Fulfillment is committed to fair, lawful, and ethical employment practices. We comply with the Fair Work Act 2009 (Cth), the National Employment Standards (NES), all relevant Modern Awards, and every other applicable Australian workplace and industrial relations law.','This applies to every worker we engage, without exception.']},
       {h:'Pay and conditions', p:['Every worker we engage is paid at or above the applicable minimum rate set by the relevant Modern Award or the national minimum wage, whichever applies. We ensure entitlements such as penalty rates, overtime, superannuation, and leave are provided in accordance with the law.']},
       {h:'National Employment Standards', p:['We uphold the National Employment Standards for all eligible employees, including maximum weekly hours, leave entitlements, public holiday provisions, and the right to fair notice and consultation.']},
       {h:'A safe and fair workplace', p:['We are committed to providing work environments free from discrimination, harassment, bullying, and unlawful treatment. We comply with all applicable Work Health and Safety (WHS) laws across our warehouse and operations.'], list:['Fair treatment regardless of background, gender, age, or other protected attribute','A workplace free from harassment, bullying, and discrimination','Proper WHS induction and safe working conditions','Clear, honest communication about roles, pay, and expectations']},
@@ -1688,11 +1688,11 @@ function FairWork({ setPage }) {
 function Footer({ setPage }) {
   return (
     <footer>
-      <div className="ft-word" aria-hidden="true">AO FULFILLMENT</div>
+      <div className="ft-word" aria-hidden="true">A&amp;O FULFILLMENT</div>
       <div className="ft-inner">
         <div className="ft-grid">
           <div className="ft-brand">
-            <div className="logo"><Mark/><div className="logo-text"><strong>AO</strong><span>Fulfillment</span></div></div>
+            <div className="logo"><Mark/><div className="logo-text"><strong>A&amp;O</strong><span>Fulfillment</span></div></div>
             <p>Order fulfilment, warehousing, direct mail and in-house printing. An Australian-owned business based in Mount Kuring-Gai, Sydney, serving QLD, VIC and NSW.</p>
           </div>
           <div className="ft-col"><h4>Company</h4><a onClick={()=>setPage('about')}>About Us</a><a onClick={()=>setPage('services')}>Our Services</a><a onClick={()=>setPage('jobs')}>Work With Us</a><a onClick={()=>setPage('contact')}>Contact</a></div>
@@ -1700,7 +1700,7 @@ function Footer({ setPage }) {
           <div className="ft-col"><h4>Contact</h4><a href="mailto:contact@aofulfillment.com.au">contact@aofulfillment.com.au</a><a href="tel:0420162255">0420 162 255</a><a>14/22-24 Beaumont Road, Mount Kuring-Gai NSW 2080</a><a href="https://abr.business.gov.au/ABN/View/87165345451" target="_blank" rel="noopener noreferrer">ABN 87 165 345 451</a></div>
         </div>
         <div className="ft-bottom">
-          <p>© 2026 AO Fulfillment. ABN 87 165 345 451.</p>
+          <p>© 2026 A&amp;O Fulfillment. ABN 87 165 345 451.</p>
           <div className="ft-badges">
             <span className="ft-badge">Privacy Act Compliant</span>
             <span className="ft-badge">Fair Work Compliant</span>
@@ -1956,7 +1956,7 @@ function ApplyNow({ setPage }) {
       <div className="inner">
         <div className="lbl lbl-lt">Now Hiring</div>
         <div className="h1 h1-lt">Apply for a Position</div>
-        <p className="sub sub-lt">Fill in your details below and we'll match you with available warehouse and fulfilment roles with AO Fulfillment.</p>
+        <p className="sub sub-lt">Fill in your details below and we'll match you with available warehouse and fulfilment roles with A&amp;O Fulfillment.</p>
       </div>
     </div>
 
